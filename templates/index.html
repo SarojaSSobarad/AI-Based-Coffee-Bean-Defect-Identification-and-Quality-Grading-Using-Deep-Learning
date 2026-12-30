@@ -1,0 +1,277 @@
+{% extends "base.html" %}
+{% block title %}CoffeeVision AI — AI Coffee Bean Defect Detection &amp; Grading{% endblock %}
+{% block content %}
+
+{% set beans = [
+  (100, 100, 32, 44, -25, '#7a4b2a'),
+  (225,  85, 30, 42,  35, '#2b1a11'),
+  (320, 175, 31, 43,  70, '#80502c'),
+  (150, 215, 30, 41,  80, '#a87a4c'),
+  (255, 225, 26, 36, -10, '#9b8a57'),
+] %}
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6">
+        <span class="eyebrow rise"><span class="dot"></span>AI-powered bean inspection</span>
+
+        <h1 class="rise" style="--d: 0.08s">
+          Grade every bean.<br />
+          <em class="gradient-text">In seconds.</em>
+        </h1>
+
+        <p class="lead rise" style="--d: 0.16s">
+          Upload a photo of one bean or a whole tray. CoffeeVision finds each
+          bean, classifies it into 7 classes and calculates SCA-referenced
+          Category 1 and Category 2 defect equivalents, with an annotated
+          image to back it up.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 mt-4 rise" style="--d: 0.24s">
+          <a href="/analyze" class="btn-cv"><i class="bi bi-camera-fill"></i>Analyze beans</a>
+          <a href="#features" class="btn-ghost">How it works <i class="bi bi-arrow-down"></i></a>
+        </div>
+
+        <div class="hero-meta rise" style="--d: 0.32s">
+          <div><strong>7</strong><span>bean classes</span></div>
+          <div><strong>Cat 1 · 2</strong><span>SCA-referenced</span></div>
+          <div><strong>&lt; 5s</strong><span>per image</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="position-relative rise" style="--d: 0.2s">
+          <div class="float-chip chip-a">
+            <span class="ic" style="background: rgba(240, 107, 92, 0.15); color: var(--bad)"><i class="bi bi-exclamation-diamond-fill"></i></span>
+            <span><small>Category 1 equivalents</small><strong>1 full defect</strong></span>
+          </div>
+
+          <div class="float-chip chip-b">
+            <span class="ic" style="background: rgba(227, 169, 107, 0.15); color: var(--accent)"><i class="bi bi-cpu-fill"></i></span>
+            <span><small>Defect prevalence</small><strong>60%</strong></span>
+          </div>
+
+          <div class="glass scanner">
+            <div class="scanner-bar">
+              <i></i><i></i><i></i>
+              <span class="ms-2">tray_0427.jpg</span>
+              <span class="live">SCANNING</span>
+            </div>
+
+            <div class="scanner-stage">
+              <svg class="beans" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <radialGradient id="shine" cx="35%" cy="30%" r="70%">
+                    <stop offset="0" stop-color="#fff" stop-opacity="0.35" />
+                    <stop offset="0.5" stop-color="#fff" stop-opacity="0.05" />
+                    <stop offset="1" stop-color="#000" stop-opacity="0.25" />
+                  </radialGradient>
+                  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+                    <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#3a2414" flood-opacity="0.45" />
+                  </filter>
+                </defs>
+                {% for cx, cy, rx, ry, rot, fill in beans %}
+                <g transform="rotate({{ rot }} {{ cx }} {{ cy }})" filter="url(#soft)">
+                  <ellipse cx="{{ cx }}" cy="{{ cy }}" rx="{{ rx }}" ry="{{ ry }}" fill="{{ fill }}" />
+                  <ellipse cx="{{ cx }}" cy="{{ cy }}" rx="{{ rx }}" ry="{{ ry }}" fill="url(#shine)" />
+                  <path
+                    d="M {{ cx - rx * 0.2 }} {{ cy - ry * 0.85 }} Q {{ cx + rx * 0.5 }} {{ cy }} {{ cx - rx * 0.2 }} {{ cy + ry * 0.85 }}"
+                    stroke="#1a0d06" stroke-opacity="0.75" stroke-width="3" fill="none" stroke-linecap="round"
+                  />
+                </g>
+                {% endfor %}
+              </svg>
+
+              <div class="bbox ok" style="left: 15.5%; top: 17%; width: 19%; height: 32%; animation-delay: 0s"><span>Healthy <b>98%</b></span></div>
+              <div class="bbox bad" style="left: 46.5%; top: 13%; width: 19.5%; height: 30%; animation-delay: 0.25s"><span>Full Black <b>94%</b></span></div>
+              <div class="bbox ok" style="left: 68.5%; top: 46%; width: 23%; height: 25%; animation-delay: 0.9s"><span>Healthy <b>96%</b></span></div>
+              <div class="bbox warn" style="left: 26%; top: 60%; width: 22.5%; height: 23.5%; animation-delay: 1.3s"><span>Partial Black <b>91%</b></span></div>
+              <div class="bbox warn" style="left: 56%; top: 62%; width: 15%; height: 26%; animation-delay: 1.5s"><span>Slight Insect <b>88%</b></span></div>
+
+              <div class="scan-line"></div>
+            </div>
+
+            <div class="scanner-foot">
+              <div><small>Beans</small><strong>5</strong></div>
+              <div><small>Healthy</small><strong class="text-success">2</strong></div>
+              <div><small>Defects</small><strong class="text-danger">3</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+{% set classes = ['Healthy','Full Black','Full Sour','Severe Insect Damage','Partial Black','Partial Sour','Slight Insect Damage'] %}
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    {% for _ in range(2) %}{% for c in classes %}<span>{{ c }}</span>{% endfor %}{% endfor %}
+  </div>
+</div>
+
+<!-- ================= FEATURES (bento) ================= -->
+<section id="features" class="section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="eyebrow"><span class="dot"></span>Capabilities</span>
+      <h2 class="section-title">A full cupping-table inspection,<br /><em>automated.</em></h2>
+      <p class="section-subtitle">
+        Detection, classification and grading run as one pipeline, so a single
+        upload gives you the full picture.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7 reveal">
+        <div class="glass feature-card big">
+          <div class="feature-icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+          <h4>7 bean classes</h4>
+          <p>
+            A MobileNetV2 classifier labels every detected bean as Healthy or
+            one of six SCA physical defects. Each defect converts to full-defect
+            equivalents using the SCA equivalence ratios.
+          </p>
+          <div class="table-scroll mt-4" style="max-height: none">
+            <table class="cv-table">
+              <thead><tr><th>Class</th><th>Category</th><th class="num">Beans = 1 full defect</th></tr></thead>
+              <tbody>
+                <tr><td><span class="tier-healthy">●</span> Healthy</td><td class="text-muted">—</td><td class="num text-muted">—</td></tr>
+                {% for name, cat, ratio in [('Full Black',1,1),('Full Sour',1,1),('Severe Insect Damage',1,5),('Partial Black',2,3),('Partial Sour',2,3),('Slight Insect Damage',2,10)] %}
+                <tr>
+                  <td><span class="{{ 'tier-severe' if cat == 1 else 'tier-mild' }}">●</span> {{ name }}</td>
+                  <td><span class="tier-tag {{ 'tier-severe' if cat == 1 else 'tier-mild' }}">Category {{ cat }}</span></td>
+                  <td class="num">{{ ratio }}</td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 reveal" style="--d: 0.1s">
+        <div class="glass feature-card">
+          <div class="feature-icon"><i class="bi bi-award-fill"></i></div>
+          <h4>Image-based assessment</h4>
+          <p>
+            Category 1 and 2 equivalents are counted from the beans detected
+            in this image. For multiple beans, the project grade uses the
+            equivalent rate per 100 detected beans.
+          </p>
+          <div class="grade-scale">
+            <div class="grade-row">
+              <b class="grade-A" style="background: rgba(94, 212, 146, 0.12)">A</b>
+              <div class="bar"><i style="width: 100%; background: var(--ok)"></i></div>
+              <small>≤ 5 per 100 beans</small>
+            </div>
+            <div class="grade-row">
+              <b class="grade-B" style="background: rgba(243, 185, 77, 0.12)">B</b>
+              <div class="bar"><i style="width: 66%; background: var(--warn)"></i></div>
+              <small>&gt; 5 and ≤ 10 per 100 beans</small>
+            </div>
+            <div class="grade-row">
+              <b class="grade-C" style="background: rgba(240, 107, 92, 0.12)">C</b>
+              <div class="bar"><i style="width: 33%; background: var(--bad)"></i></div>
+              <small>&gt; 10 per 100 beans</small>
+            </div>
+          </div>
+          <p class="small text-muted mt-3 mb-2">
+            <b style="color: var(--text)">Single-bean images:</b>
+            <span class="text-success">Healthy = A</span> ·
+            <span class="text-warning">Category 2 = B</span> ·
+            <span class="text-danger">Category 1 = C</span>
+          </p>
+          <p class="disclaimer mt-3 mb-0">Project-specific thresholds applied to the uploaded image; not an official 350 g SCA assessment or SCA grade.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="glass feature-card">
+          <div class="feature-icon"><i class="bi bi-bounding-box-circles"></i></div>
+          <h4>Finds every bean</h4>
+          <p>YOLOE segmentation locates bean candidates; touching beans may still need a clear, well-lit image for reliable separation.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal" style="--d: 0.1s">
+        <div class="glass feature-card">
+          <div class="feature-icon"><i class="bi bi-image-fill"></i></div>
+          <h4>Annotated output</h4>
+          <p>Every bean is boxed and colour-coded on your image (healthy, mild or severe) so you can check the result at a glance.</p>
+        </div>
+      </div>
+
+      <div class="col-md-12 col-lg-4 reveal" style="--d: 0.2s">
+        <div class="glass feature-card">
+          <div class="feature-icon"><i class="bi bi-file-earmark-text-fill"></i></div>
+          <h4>Full report &amp; history</h4>
+          <p>Per-bean confidence, defect breakdown and a copyable inspection report, saved to history automatically.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="eyebrow"><span class="dot"></span>Pipeline</span>
+      <h2 class="section-title">From photo to grade in <em>four steps</em></h2>
+    </div>
+
+    <div class="row g-4 steps">
+      {% set steps = [
+        ('Upload', 'Drop a photo of one bean or a whole tray on a plain background.'),
+        ('Detect', 'Each bean is located and cropped with a tight bounding box.'),
+        ('Classify', 'Every crop is classified into one of 7 classes: Healthy or one of six SCA defects.'),
+        ('Grade', 'Defect prevalence, Category 1 and 2 equivalents and a project grade are calculated.'),
+      ] %}
+      {% for title, text in steps %}
+      <div class="col-sm-6 col-lg-3 reveal" style="--d: {{ loop.index0 * 0.08 }}s">
+        <div class="glass step-card">
+          <div class="step-num gradient-text">0{{ loop.index }}</div>
+          <h4>{{ title }}</h4>
+          <p>{{ text }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH ================= -->
+<section class="section pt-0">
+  <div class="container text-center">
+    <div class="reveal">
+      <span class="eyebrow"><span class="dot"></span>Under the hood</span>
+      <h2 class="section-title mb-5">Built on a proven stack</h2>
+    </div>
+    <div class="tech-row reveal">
+      <span class="tech-pill"><i class="bi bi-filetype-py"></i>Python</span>
+      <span class="tech-pill"><i class="bi bi-diagram-3-fill"></i>TensorFlow</span>
+      <span class="tech-pill"><i class="bi bi-phone-fill"></i>MobileNetV2</span>
+      <span class="tech-pill"><i class="bi bi-globe2"></i>YOLOE segmentation</span>
+      <span class="tech-pill"><i class="bi bi-eye-fill"></i>OpenCV</span>
+      <span class="tech-pill"><i class="bi bi-cup-hot-fill"></i>Flask</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="glass cta-card reveal">
+      <span class="eyebrow"><span class="dot"></span>Ready when you are</span>
+      <h2 class="mt-3">Put your beans<br /><em class="gradient-text">under the lens.</em></h2>
+      <p>Upload an image and get a per-bean quality assessment in seconds.</p>
+      <a href="/analyze" class="btn-cv"><i class="bi bi-camera-fill"></i>Start AI analysis</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

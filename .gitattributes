@@ -1,0 +1,2 @@
+ViT-B-32.pt filter=lfs diff=lfs merge=lfs -text
+mobileclip2_b.ts filter=lfs diff=lfs merge=lfs -text

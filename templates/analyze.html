@@ -1,0 +1,245 @@
+{% extends "base.html" %}
+{% block title %}Analyze — CoffeeVision AI{% endblock %}
+{% block content %}
+
+<section class="pb-5">
+  <div class="container">
+    <!-- ================= HEADER ================= -->
+    <div class="page-head">
+      <span class="eyebrow rise"><span class="dot"></span>Inspection lab</span>
+      <h1 class="rise" style="--d: 0.08s">Analyze your <em class="gradient-text">coffee beans</em></h1>
+      <p class="section-subtitle mx-auto rise" style="--d: 0.16s">
+        Upload a single bean or a group image. Every bean is detected,
+        classified and graded.
+      </p>
+    </div>
+
+    <!-- ================= UPLOAD ================= -->
+    <div class="row justify-content-center" id="uploadArea">
+      <div class="col-lg-8">
+        <div class="glass upload-card rise" id="uploadCard" style="--d: 0.22s">
+          <div class="upload-box" id="dropZone">
+            <input type="file" name="image" id="imageInput" accept=".jpg,.jpeg,.png" aria-label="Upload coffee bean image" />
+            <div class="upload-placeholder" id="uploadPlaceholder">
+              <div class="upload-orb"><i class="bi bi-cloud-arrow-up-fill"></i></div>
+              <h5>Drop your image here, or <span class="text-accent">browse</span></h5>
+              <p>Plain, contrasting backgrounds give the best detection</p>
+              <div class="format-tags"><span>JPG</span><span>JPEG</span><span>PNG</span><span>≤ 50 MB</span></div>
+            </div>
+          </div>
+
+          <div class="preview-area mt-4" id="previewArea" style="display: none">
+            <div class="preview-frame">
+              <img id="previewImage" src="" alt="Coffee bean preview" />
+              <div class="scan-line"></div>
+            </div>
+            <div class="preview-meta">
+              <i class="bi bi-image"></i>
+              <span id="previewInfo"></span>
+              <button type="button" class="btn-ghost btn-sm-cv ms-auto" id="changeImageBtn">
+                <i class="bi bi-arrow-repeat"></i>Change
+              </button>
+            </div>
+          </div>
+
+          <div id="errorMsg" class="cv-alert mt-3" role="alert" style="display: none"></div>
+
+          <div class="text-center mt-4">
+            <button class="btn-cv analyze-btn px-5" id="analyzeBtn" disabled>
+              <i class="bi bi-cpu-fill"></i>Analyze using AI
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROGRESS ================= -->
+    <div class="row justify-content-center mt-4" id="progressArea" style="display: none">
+      <div class="col-lg-8">
+        <div class="glass progress-card">
+          <div class="progress-steps">
+            <div class="pstep" id="step1"><div class="pstep-icon"><i class="bi bi-search"></i></div><div class="pstep-text">Detecting beans</div></div>
+            <div class="pstep" id="step2"><div class="pstep-icon"><i class="bi bi-cpu"></i></div><div class="pstep-text">Classifying defects</div></div>
+            <div class="pstep" id="step3"><div class="pstep-icon"><i class="bi bi-calculator"></i></div><div class="pstep-text">Scoring quality</div></div>
+            <div class="pstep" id="step4"><div class="pstep-icon"><i class="bi bi-check2"></i></div><div class="pstep-text">Preparing report</div></div>
+          </div>
+          <div class="cv-progress"><div class="cv-progress-bar" id="analysisProgressBar"></div></div>
+          <p class="text-muted small text-center mt-3 mb-0">
+            The first analysis can take longer while AI models load. Later scans reuse the loaded models.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= RESULTS ================= -->
+    <div id="resultsSection" style="display: none">
+      <!-- Grade hero -->
+      <div class="glass result-hero mt-5 reveal" id="gradeBanner">
+        <div class="row align-items-center g-4 position-relative">
+          <div class="col-md-5 col-lg-4 text-center">
+            <div class="grade-ring" id="gradeRing">
+              <div class="grade-ring-inner">
+                <div class="grade-badge-large" id="gradeBadge">—</div>
+                <small>Grade</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-7 col-lg-8">
+            <span class="eyebrow"><span class="dot"></span>Project-specific grade</span>
+            <h2 class="grade-headline" id="gradeDescription">—</h2>
+            <div class="score-line">
+              <div><small>Defect share in image</small><strong id="sumPrevalence">—</strong></div>
+              <div><small>Category 1 equivalents</small><strong id="sumCat1" class="text-danger">—</strong></div>
+              <div><small>Category 2 equivalents</small><strong id="sumCat2" class="text-warning">—</strong></div>
+              <div><small>Total equivalents in image</small><strong id="sumEquivalents">—</strong></div>
+              <div><small>Equivalent rate per 100 beans</small><strong id="sumEquivalentRate">—</strong></div>
+            </div>
+            <div class="meta-chips" id="metaChips"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat tiles -->
+      <div class="row g-3 mt-1">
+        <div class="col-6 col-lg-4 reveal">
+          <div class="dashboard-stat">
+            <div class="st-icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+            <h2 id="sumTotalBeans">—</h2><span>Beans detected</span>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 reveal" style="--d: 0.08s">
+          <div class="dashboard-stat tone-ok">
+            <div class="st-icon"><i class="bi bi-check-circle-fill"></i></div>
+            <h2 id="sumGoodBeans" class="text-success">—</h2><span>Healthy beans</span>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4 reveal" style="--d: 0.16s">
+          <div class="dashboard-stat tone-bad">
+            <div class="st-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+            <h2 id="sumDefectBeans" class="text-danger">—</h2><span>Defective beans</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image + breakdown -->
+      <div class="row g-4 mt-1">
+        <div class="col-lg-7 reveal">
+          <div class="glass result-card">
+            <h4 class="result-title"><i class="bi bi-bounding-box"></i>Detected beans</h4>
+            <p class="text-muted small mb-3">Click the image to enlarge.</p>
+            <div class="annotated-wrap" id="annotatedWrap">
+              <img id="annotatedImage" src="" alt="Annotated coffee beans" />
+            </div>
+            <div class="legend">
+              <span class="tier-healthy"><i></i>Healthy</span>
+              <span class="tier-severe"><i></i>Category 1 defect</span>
+              <span class="tier-mild"><i></i>Category 2 defect</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5 reveal" style="--d: 0.1s">
+          <div class="glass result-card">
+            <h4 class="result-title"><i class="bi bi-bar-chart-fill"></i>Defect classification</h4>
+            <p class="text-muted small mb-4">Beans in each of the 7 classes.</p>
+            <div id="simpleDefectResults"></div>
+
+            <div class="mix-wrap">
+              <h6 class="result-title" style="font-size: 1rem"><i class="bi bi-pie-chart-fill"></i>Category mix</h6>
+              <p class="text-muted small mb-3">Detected beans by SCA defect category.</p>
+              <div id="severityMix"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About the detected beans -->
+      <div class="glass result-card mt-4 reveal">
+        <h4 class="result-title"><i class="bi bi-info-circle-fill"></i>About the detected beans</h4>
+        <p class="text-muted small mb-4">What each detected class means and why it matters for the cup.</p>
+        <div class="row g-3" id="aboutBeans"></div>
+      </div>
+
+      <!-- SCA-referenced equivalents -->
+      <div class="glass result-card mt-4 reveal">
+        <h4 class="result-title"><i class="bi bi-calculator-fill"></i>SCA-referenced defect equivalents</h4>
+        <p class="text-muted small mb-4">
+          Equivalents are calculated separately for each defect type, with fractions discarded.
+        </p>
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <div class="cat-card cat-1">
+              <small>Category 1 equivalents</small>
+              <strong id="cat1Big">—</strong>
+              <span id="cat1Rate">—</span>
+              <code>Full Black ÷ 1 + Full Sour ÷ 1 + Severe Insect ÷ 5</code>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="cat-card cat-2">
+              <small>Category 2 equivalents</small>
+              <strong id="cat2Big">—</strong>
+              <span id="cat2Rate">—</span>
+              <code>Partial Black ÷ 3 + Partial Sour ÷ 3 + Slight Insect ÷ 10</code>
+            </div>
+          </div>
+        </div>
+        <div class="table-scroll" style="max-height: none">
+          <table class="cv-table">
+            <thead>
+              <tr><th>Defect</th><th>Category</th><th class="num">Count</th><th class="num">Beans per defect</th><th class="num">Calculation</th><th class="num">Full defects</th></tr>
+            </thead>
+            <tbody id="equivTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Per-bean table -->
+      <div class="glass result-card mt-4 reveal">
+        <h4 class="result-title"><i class="bi bi-list-ol"></i>Per-bean analysis</h4>
+        <p class="text-muted small mb-3">Class and confidence for each detected bean.</p>
+        <div class="table-scroll">
+          <table class="cv-table">
+            <thead>
+              <tr><th>#</th><th>Class</th><th>Category</th><th>Classification</th><th class="num">Detection</th></tr>
+            </thead>
+            <tbody id="beanTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Report -->
+      <div class="glass result-card mt-4 reveal">
+        <details class="report-details">
+          <summary>
+            <h4 class="result-title mb-0"><i class="bi bi-file-earmark-text-fill"></i>Full inspection report</h4>
+            <i class="bi bi-chevron-down chev"></i>
+          </summary>
+          <pre class="report-pre" id="reportContent"></pre>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <button class="btn-ghost btn-sm-cv" onclick="copyReport()"><i class="bi bi-clipboard"></i>Copy</button>
+            <button class="btn-ghost btn-sm-cv" onclick="downloadReport()"><i class="bi bi-download"></i>Download .txt</button>
+          </div>
+        </details>
+      </div>
+
+      <p class="disclaimer text-center mt-4">
+        <i class="bi bi-info-circle me-1"></i>Illustrative results only. This
+        is an image-based, SCA-referenced indicator, not an official 350 g SCA
+        assessment. Grades A/B/C are project-specific thresholds, not SCA grades.
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 mb-4">
+        <button class="btn-ghost" onclick="resetAnalysis()"><i class="bi bi-arrow-left"></i>Analyze another image</button>
+        <a href="/history" class="btn-cv"><i class="bi bi-clock-history"></i>View history</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt="Annotated coffee beans, enlarged" /></div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/analyze.js') }}"></script>
+{% endblock %}

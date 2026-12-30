@@ -1,0 +1,1987 @@
+======================================================================
+COFFEE BEAN DATASET - EXACT DUPLICATE REPORT
+======================================================================
+
+Dataset path: C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder
+
+Total images checked       : 5124
+Duplicate groups found    : 329
+Images belonging to groups: 658
+Extra duplicate copies    : 329
+
+⚠️ EXACT DUPLICATE GROUPS
+======================================================================
+
+Duplicate Group 1
+MD5 Hash: 46990957dc885628cfdf0ffa45ab1c1c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_12_jpg.rf.4d057149ec23159aa94ddc4cc29422db.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_12_jpg.rf.dcdf881e2691a2a0411a1c2ee13f8982.jpg
+
+Duplicate Group 2
+MD5 Hash: 5aa1619c690b8e02b3692b6a03eb92ce
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_21_jpg.rf.86a3f5850c536a1b5693ef42524e5b2c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_21_jpg.rf.d9a5ee24af32c404c799843a312f690f.jpg
+
+Duplicate Group 3
+MD5 Hash: 30dd1abdc384493a39eff8ca9149ca86
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_22_jpg.rf.fd56795ae63c923c3480d2e8fbbffaa2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_22_jpg.rf.84bed46328434f866ecd7df0f7244218.jpg
+
+Duplicate Group 4
+MD5 Hash: 017bf86ef7c43a24d8cf0ce90aac4cc7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_34_jpg.rf.2ae145507bb7f88deb29cc2790c3a292.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_34_jpg.rf.b2e94c4fa830ce94a8730658899b562c.jpg
+
+Duplicate Group 5
+MD5 Hash: d840e11ab1aca53d310a767f4f11263b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_39_jpg.rf.c227b1c7bedc06c542f363cd415f407b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_39_jpg.rf.0e96e86cecbc6ff0c65346a4578ee373.jpg
+
+Duplicate Group 6
+MD5 Hash: 284269c3d9a0b8926c6858e59e1e0180
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Black\Full-Black_41_jpg.rf.1b23fdf0eb1678e387044dbcb273f067.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_41_jpg.rf.f63f8d839b2df015bc30e37de391df51.jpg
+
+Duplicate Group 7
+MD5 Hash: 28bc8fe717d778debab4cfc47a731e06
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_07_jpg.rf.61d6c582a3f9147bdef1bf61192ddf3c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_07_jpg.rf.f5b6fdacb407b564bf64e730a1d7a38a.jpg
+
+Duplicate Group 8
+MD5 Hash: ef0b813c17e767823f43ed67d2bf2b36
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_09_jpg.rf.73ff1d0afeedceb27d40114eac05c3f4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_09_jpg.rf.1e2a18ffe6004ae12f49e27775a01f21.jpg
+
+Duplicate Group 9
+MD5 Hash: 3bd0fde743cf08002be6c4a039bd1069
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_10_jpg.rf.66afde86661429f7cb0738e74cfa2d7a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_10_jpg.rf.eeb7f8e79664d2f2e1a6545a88457ba0.jpg
+
+Duplicate Group 10
+MD5 Hash: a7dce5f481b7d3af1eaca38b3b5665f2
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_15_jpg.rf.5609bc7575b3e94160d0df6c1e366efb.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_15_jpg.rf.6311619a86b524657c2d4ffc59d2ea24.jpg
+
+Duplicate Group 11
+MD5 Hash: 73c2ccb1484ca84932b75a5e91ebe058
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_21_jpg.rf.4525fd06b517591ecf8f57703010473c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_21_jpg.rf.30b4a45e38593a653a42ff0073d3d2bf.jpg
+
+Duplicate Group 12
+MD5 Hash: ac40db8cc037bd4d8ac09c50f52ca33f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_39_jpg.rf.884f00b77ccd8ea93d8b7b8576d17bcf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_39_jpg.rf.27c3ba8ec376a0e17b66e8d73e357ed8.jpg
+
+Duplicate Group 13
+MD5 Hash: 1eb9deb5b4740e5ac6e5b1cdc707921b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_40_jpg.rf.5d482810517b28dd83f18b0ae4d8396a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_40_jpg.rf.b3a1e39534fed1d350e61cacbd5e1da4.jpg
+
+Duplicate Group 14
+MD5 Hash: a83f518d3ddc16d51549beea43ee159d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_43_jpg.rf.305e9b512b8b27ebc31478518757e3f8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_43_jpg.rf.d79c16e53df9386610a9c0d0e5c3a633.jpg
+
+Duplicate Group 15
+MD5 Hash: 770d48d51fc3b10961806f47fef5a625
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_54_jpg.rf.d6310b13f29c4e6dffc47d6c47417b8a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_54_jpg.rf.9048d04fd3da92149aa26fb5d0cf2b90.jpg
+
+Duplicate Group 16
+MD5 Hash: da03bce2fefde6c9a3c40f0f88a88d32
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_57_jpg.rf.260c8576f7e2da914818e68a8df50cd2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_57_jpg.rf.abecdb564a00ba8ebea38c9b5430abdc.jpg
+
+Duplicate Group 17
+MD5 Hash: cd5b31b62eb206e2582c065482444baa
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Full Sour\Full-Sour_75_jpg.rf.21fb6bcad46a46bb14e13b2af3ee4608.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_75_jpg.rf.4282c193929fcd4654c7ab1c628d2084.jpg
+
+Duplicate Group 18
+MD5 Hash: b34e661f4f97bae74533b31f26b94e94
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Healthy\peaberry_44.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_44(1).jpg
+
+Duplicate Group 19
+MD5 Hash: c9f281065a9a8789d6d67a196ca44b2f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_05_jpg.rf.b54bd302ac0857bba05076cd7ff30289.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_05_jpg.rf.89c21c58696f8f573a2a792addee3db5.jpg
+
+Duplicate Group 20
+MD5 Hash: 67948bdde36c1adf59736e70d25a65bb
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_09_jpg.rf.2cbc9752eecad8c3f1dbc72e97986565.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_09_jpg.rf.61b6cc169a41ffe357540e7a434696d1.jpg
+
+Duplicate Group 21
+MD5 Hash: 1c901d8892025c4bcdb0549747adeb02
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_14_jpg.rf.6fa7f2ec95bc8761d29a1bcef69195f2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_14_jpg.rf.689743f3edc16257bb4674c26a8daacb.jpg
+
+Duplicate Group 22
+MD5 Hash: 3429803e9c7d7e9ec357a7133a4f3dea
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_30_jpg.rf.e05467b09b07db5f089ba1be95b64b1d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_30_jpg.rf.41bc2233e2355f50a434e6c9d72413c7.jpg
+
+Duplicate Group 23
+MD5 Hash: 16055d1dba5f434665bb1af5a27f6528
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_35_jpg.rf.12194293503abc808e01bd3d44853195.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_35_jpg.rf.aef477454f69bdd8afd3c03882c10cba.jpg
+
+Duplicate Group 24
+MD5 Hash: 6b05144a9dd7a63ecd6f76a4c5e59e37
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_41_jpg.rf.d3956076bcc58fc7e7e48211009ee3e2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_41_jpg.rf.3c813e188105b5db04323ca48361377b.jpg
+
+Duplicate Group 25
+MD5 Hash: 3f08655340be2e6552bdf2e6f45d4f6d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_44_jpg.rf.e9756c24b227907a7d4867b830c0b212.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_44_jpg.rf.24e1f0fe5d2a10535a552960917f483e.jpg
+
+Duplicate Group 26
+MD5 Hash: 860ca57bfcdd929ff7a81cd197456c27
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_48_jpg.rf.f6df55e6f491677b2f7c486623ed782e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_48_jpg.rf.acd82650481a47df796244efe16949eb.jpg
+
+Duplicate Group 27
+MD5 Hash: d05ffd518a0f33775451d9015ecfa7c5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Black\Partial-Black_49_jpg.rf.78ef5e71bb9cf029a09e8a9d27a9c7fd.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_49_jpg.rf.e7151e4dfc9805fbb007bde49739251b.jpg
+
+Duplicate Group 28
+MD5 Hash: fa32e6c6f0e3ca5a5ee9f328488dc830
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Sour\Partial-Sour_02_jpg.rf.02d3a2697fa029b4bb419c2ec0f4583d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_02_jpg.rf.06f0547d12bcbc43cff62a88f3386564.jpg
+
+Duplicate Group 29
+MD5 Hash: 132fe2939e8b8445c6d019e75233b38d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Sour\Partial-Sour_09_jpg.rf.c3e81a7022b169b226c6dffe59a87ff6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_09_jpg.rf.0ca248a99ba4774405e972d00d4102b8.jpg
+
+Duplicate Group 30
+MD5 Hash: 717b8ed10ba45fd73485da6d2e2afde7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Sour\Partial-Sour_18_jpg.rf.2cdc2370ca67337fce6ca546cc61f5cd.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_18_jpg.rf.bf30914f542df1946b641a0ae9f7dceb.jpg
+
+Duplicate Group 31
+MD5 Hash: b9af456a75b4c4b87efcdff4851c1936
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Sour\Partial-Sour_23_jpg.rf.2a2b0ddc8bd8a94d02e4eb2947ee6aaf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_23_jpg.rf.bb660448944d57d64442f948dcce2f3c.jpg
+
+Duplicate Group 32
+MD5 Hash: d12980dcdd16b594b4f76a845a96c092
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Partial Sour\Partial-Sour_43_jpg.rf.828e63894cb46f54bc8b03e516b5408d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_43_jpg.rf.83fdabb736bfe01eb57ab1fac1aa067f.jpg
+
+Duplicate Group 33
+MD5 Hash: 5ca795538978768fa3e8dbaea8f892a4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_14_jpg.rf.9cd5ad3ef0e23fed3c7c6c6100792d6c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_14_jpg.rf.0b6da4b0e4d62f0c9917b3fa85250da0.jpg
+
+Duplicate Group 34
+MD5 Hash: db130c2a1beb6e6fbae16f6d2340ea2d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_18_jpg.rf.207df6d36803d00339e3ec47155560e0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_18_jpg.rf.d16851cc1d26b1ec466e47d6e11b69ec.jpg
+
+Duplicate Group 35
+MD5 Hash: 75373b0763e1d808936aadc88e35f446
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_27_jpg.rf.552510930fcaa62afa15c61a2384c081.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_27_jpg.rf.829cb65b1ad3d78b8933f66a8dd25659.jpg
+
+Duplicate Group 36
+MD5 Hash: a438845769dc21a36e798a874e2f0bce
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_39_jpg.rf.96f4e9cd306bf4b778ec12dca4fbe9b2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_39_jpg.rf.fe673d981e7cd195d8433da5df0f3b5e.jpg
+
+Duplicate Group 37
+MD5 Hash: 92d72d09d0b9c8b76cabd9c24d84d46a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_53_jpg.rf.8f534173fe61fcef1f8a17f9d7b3a52b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_53_jpg.rf.ca72f918d0d61b896cb4d7fa8898b588.jpg
+
+Duplicate Group 38
+MD5 Hash: 762353ba0bd1257f490adca1880604bc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Severe Insect Damange\Severe-Insect-Damange_55_jpg.rf.fbbac78ede99618b6a4e66a0b5db25dc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_55_jpg.rf.088bd986a8824602d053eca741a80282.jpg
+
+Duplicate Group 39
+MD5 Hash: 8f9e9baa27d2d8aea219843f8976a458
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_06_jpg.rf.b5a964c89e25fd6923601b3d6253fcb7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_06_jpg.rf.278110df32f23ada8d5fa7155216132f.jpg
+
+Duplicate Group 40
+MD5 Hash: 9bee54d6998fc7ad99d8ae4ce03535e8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_11_jpg.rf.8c5c5df129000af7c9514d55b4329f2b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_11_jpg.rf.4ae88d179d7cfce2099de1f257ad07a0.jpg
+
+Duplicate Group 41
+MD5 Hash: 98197b9934b88aaca7284ed9de1b0f39
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_12_jpg.rf.45f3e60dad6d7520be1944aff53dcd5e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_12_jpg.rf.47ba049723e79bf95d87e6ddea6d89c7.jpg
+
+Duplicate Group 42
+MD5 Hash: 1d17f1781a44a23a1162bb5bde469ab4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_13_jpg.rf.28f5e62cda8787d0ed673ac836cb6bbc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_13_jpg.rf.5fd99894b7a36b824c5da00f7f69936b.jpg
+
+Duplicate Group 43
+MD5 Hash: 6f2ef9498373766c12c0dfae3dc84711
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_17_jpg.rf.0bf40a490fdd7bd4c899a033adbce54f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_17_jpg.rf.fd09d02a605d6c0ad1f0d4139233d41c.jpg
+
+Duplicate Group 44
+MD5 Hash: d302939edcf07fe368c6eecac8bc19d3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_21_jpg.rf.6f4b220c47129013cc7ff82f65b39c8a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_21_jpg.rf.8c540ccf3da2b58d17dc26c8bcd75873.jpg
+
+Duplicate Group 45
+MD5 Hash: ed3c8dd922701b460c62ae0f967e2071
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_24_jpg.rf.7d1a4e3217d64c68e778166282bae9f3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_24_jpg.rf.753005f398e8de6cd936282547056317.jpg
+
+Duplicate Group 46
+MD5 Hash: a93b701bd421c66e0c875126f573e3ee
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_25_jpg.rf.b6e3ec5fda9ec685ab8f86a6b743b6aa.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_25_jpg.rf.e863185176fb184b6e16cd653ea4efd3.jpg
+
+Duplicate Group 47
+MD5 Hash: e5f71c18df3b48e31c0893570bab63a0
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_27_jpg.rf.7b65a8f2c259d4fecaa8911a58281471.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_27_jpg.rf.d67f90d04091f8b30e832bf82e0c7160.jpg
+
+Duplicate Group 48
+MD5 Hash: a098850df7f687275dfcf0b37d9a0c0c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_42_jpg.rf.5ddb6c31ddc14a8a1cb71a46b41a10e2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_42_jpg.rf.d06476c61e9e9c8a68705664e9fb9091.jpg
+
+Duplicate Group 49
+MD5 Hash: c68bd92be55d4e1b2a4d1bf92c0bdca6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_45_jpg.rf.97969e60e4fb031a03012d4c869c66d5.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_45_jpg.rf.5614e4cd01f1fea21f4ee3dc778a3f55.jpg
+
+Duplicate Group 50
+MD5 Hash: 0a184149c5241e83f71b5dcb6ad70d3c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_51_jpg.rf.c9ee3cadf44c447fbafe5b79242c7b38.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_51_jpg.rf.70fb9750fcd68444158d7a6711f373d3.jpg
+
+Duplicate Group 51
+MD5 Hash: 79c18fe2862a548e6828679012e5b7cc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\test\Slight Insect Damage\Slight-Insect-Damage_53_jpg.rf.a92d7e296c41cc812d2c00dda5663d29.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_53_jpg.rf.ebddce22a51c0201ac47755eb6f30f6c.jpg
+
+Duplicate Group 52
+MD5 Hash: 879062fd679f208e75b8916b7da5e195
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_01_jpg.rf.2ea72cd91ae3f9477b9659531ea404d1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_01_jpg.rf.7317e470b45112e51d28b817b8a1c1c5.jpg
+
+Duplicate Group 53
+MD5 Hash: 84008aea604a8058c8556b0aad0b6a13
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_02_jpg.rf.42cc39a8f479479a073e7e124ccc425d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_02_jpg.rf.5a687c1b443f07d38355d5a58d59df89.jpg
+
+Duplicate Group 54
+MD5 Hash: 6cb521209a7e87d9f33203da128105f0
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_04_jpg.rf.61c540e0218433a01ee3fc7928bc2293.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_04_jpg.rf.85f856d5e010b7f8409dd3dfa9da198e.jpg
+
+Duplicate Group 55
+MD5 Hash: 2ec2659dba992a03b4e9d003b1143d96
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_05_jpg.rf.3c47ab2f51553132e3fec1fed6a9fab1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_05_jpg.rf.5090da5cf6e247a77076ab5fe9514209.jpg
+
+Duplicate Group 56
+MD5 Hash: 4309f5f43d1f1aecad59da4773deca7a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_06_jpg.rf.61c3df96384c3ed4b45818ebe5c94531.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_06_jpg.rf.7d2e1624e9faa517e819ba2b5c0d3376.jpg
+
+Duplicate Group 57
+MD5 Hash: ec26b9b1d7fc55c14cfc209cf006d902
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_07_jpg.rf.9e14a95ff0f58854d1a9816578490ccf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_07_jpg.rf.d6adc6134f0a156a22fc6b4a2b8828ec.jpg
+
+Duplicate Group 58
+MD5 Hash: 2f4a3b0e6dfd585d1da0a2c6db433f59
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_08_jpg.rf.a424b37c37d8910ddd8d276bee2b1681.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_08_jpg.rf.a986f7c80dcba6e71f40aceaa4cf21b5.jpg
+
+Duplicate Group 59
+MD5 Hash: a3efed283a9f53df45100f695bc0c8ec
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_09_jpg.rf.60b1902aaea0f8d7fa487cc9b06b166d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_09_jpg.rf.93d8d5824aa36eee909eb7d9fb2b0aaa.jpg
+
+Duplicate Group 60
+MD5 Hash: 7f72ea0e50595a9e8f1765ae06409891
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_10_jpg.rf.524f1de1fbe6239911e2befe7a4434d0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_10_jpg.rf.3cf0cbf2e30fc135becba0c91f8c3f35.jpg
+
+Duplicate Group 61
+MD5 Hash: da3c57291bdff8a1d4ef23b0d6ad10ae
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_11_jpg.rf.e1cfeb494f1e79afb105ac4d6cebf3c6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_11_jpg.rf.241fa4aec156b590e9635bbf778645ae.jpg
+
+Duplicate Group 62
+MD5 Hash: 157a3ac5d3f69e76769f767c4587363a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_14_jpg.rf.7114476cb0992b38f9016e2d8e140655.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_14_jpg.rf.40224261b947c4da8d96dc7af2149d26.jpg
+
+Duplicate Group 63
+MD5 Hash: c40a2b93fe1b99e6cef0ed8bf6fe49bf
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_15_jpg.rf.ad55b46c8e997d0392bed4947bc5aa42.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_15_jpg.rf.ae639bfc81a7f580587e5846c0a05fab.jpg
+
+Duplicate Group 64
+MD5 Hash: 282fa557b644aec8e2d9aa6197bd0d53
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_16_jpg.rf.0ac89c1d37330e51e81d8c95cd866e9e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_16_jpg.rf.d1296d4553ca527a85c1a0f46eaac7cb.jpg
+
+Duplicate Group 65
+MD5 Hash: 5ac041e26c1f8218d50fa1fef26121f3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_17_jpg.rf.e3c81a27ed598515fbb1f3ad47c6194e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_17_jpg.rf.f010c92203dfe3d184c2ea3dd9ff64a6.jpg
+
+Duplicate Group 66
+MD5 Hash: 096f5693f8aa6d23169825a11d1d83e8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_18_jpg.rf.2f82c086af14ef9773b4c1d38c89bc5a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_18_jpg.rf.3143b536538072f4914cac947217470f.jpg
+
+Duplicate Group 67
+MD5 Hash: 214430fa32f2c7cb6a01e7cd77783b7c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_19_jpg.rf.9bf269536e6481dbbfe341df13c6e7c9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_19_jpg.rf.c186d754842fc06fd3fe1e1e239d454e.jpg
+
+Duplicate Group 68
+MD5 Hash: f06c69c62db685782bb76be70e7ef6f5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_20_jpg.rf.6b260a9bc7558b03d6b7d7d3844c06f0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_20_jpg.rf.8215298aa3fb9f1802d4e2309ca0cd5b.jpg
+
+Duplicate Group 69
+MD5 Hash: aac9ab7ad4faf64ec8f08ac7e8439405
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_23_jpg.rf.796eefbc739c4b743af6be5fb7b9f7a0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_23_jpg.rf.c35e8228a7ee884de8abb52a424e5c3a.jpg
+
+Duplicate Group 70
+MD5 Hash: 131f3e959a1293ec93529f74b82b8535
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_24_jpg.rf.b1654aab432208b2caa84caeb16d97d4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_24_jpg.rf.c3ede0aea2fbda14b1aab9bd58c01906.jpg
+
+Duplicate Group 71
+MD5 Hash: e0460672b376a7510a53db816c5b204a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_25_jpg.rf.309b1436ca0e43fa57bf69870c12d69f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_25_jpg.rf.aa2d436b96256436c1c7f1ea53bb7b24.jpg
+
+Duplicate Group 72
+MD5 Hash: 7350e1e64fc7d6d35d0f847e70ddd453
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_26_jpg.rf.e054abd74dcfa32910a1954fed01e66b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_26_jpg.rf.255f03555b0537f912d9c2fdcf6b80a0.jpg
+
+Duplicate Group 73
+MD5 Hash: a9417d64012f927d5ded049c4a5bab76
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_27_jpg.rf.9a20beeb701a9c18643529fd8f7d6fc3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_27_jpg.rf.dd03053f7a31acc601bbff465e181218.jpg
+
+Duplicate Group 74
+MD5 Hash: 7c7d23e32391cc7c0d5bed2ea0f5bb1e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_28_jpg.rf.7f7f5d677517661d6663af5a170c7885.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_28_jpg.rf.aa3dc05d12b3c0e0e816c9c8453c72a7.jpg
+
+Duplicate Group 75
+MD5 Hash: 994450b8376b2a9e5b95be7dd011d18c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_29_jpg.rf.30f65c788aa1888afd65e02afd11acdc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_29_jpg.rf.90ab671b5fa79d58fdcc6eb3d80a61aa.jpg
+
+Duplicate Group 76
+MD5 Hash: 07be18e2eb4612a0f37f120d4b1e862f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_30_jpg.rf.0451eb8e81857f7fc3025468da44b73a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_30_jpg.rf.ddb837d630f3ab5cc0a242766a28c319.jpg
+
+Duplicate Group 77
+MD5 Hash: e35c381a934589a21c17b047b506458f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_31_jpg.rf.4b61d74c8709beb48a0ce3d29264e1ff.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_31_jpg.rf.77202534939a2df2b9f6dccb5bdef2af.jpg
+
+Duplicate Group 78
+MD5 Hash: 7cb8e34126c819b624cff1f2b100bcff
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_32_jpg.rf.5664fb18c6792819f608794ac1b3594c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_32_jpg.rf.90e720ca13fe9d340823d1871085e907.jpg
+
+Duplicate Group 79
+MD5 Hash: a04b91739c829601c107a5ecfa46644f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_33_jpg.rf.30a1d8b4862fd3e6d19af05604afcb1d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_33_jpg.rf.b88589d3fa89e97c483b5012622705d3.jpg
+
+Duplicate Group 80
+MD5 Hash: d14c6d3717d0022ee0e0ab80b08a9da3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_35_jpg.rf.12478c03305252c224cda0dcb6829dfe.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_35_jpg.rf.671d44064e77aba93727ba2197047b41.jpg
+
+Duplicate Group 81
+MD5 Hash: abcbc1effe23167644bfa302c826913f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_36_jpg.rf.a9e46c35b6ad64cb5bc7e33843987202.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_36_jpg.rf.7f2cb941e91c524cf9e82c5c5929ffd6.jpg
+
+Duplicate Group 82
+MD5 Hash: b225877738bcea9314348a427ff2d26f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_37_jpg.rf.ea628b3bcb2b5328eb2cee440b993091.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Black\Full-Black_37_jpg.rf.d96a61ec38ae144872066030e001519e.jpg
+
+Duplicate Group 83
+MD5 Hash: bbdf1c66f5782d1f3214eb94e84dccd5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_38_jpg.rf.3a755bd3422717f30a000b5ad15244f3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_38_jpg.rf.ee291ff22ff44729fb0ebdb7ccad2317.jpg
+
+Duplicate Group 84
+MD5 Hash: bbfe8466a0c5733a22e31cbbacac7f62
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_40_jpg.rf.57ead9974a430f829991af4d17edacf0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Black\Full-Black_40_jpg.rf.f912a604f013f5d67592516c38678f37.jpg
+
+Duplicate Group 85
+MD5 Hash: ee0281eef8121bb387ac75cfcf5b307d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_01_jpg.rf.b5a08c0d602219b571bd9e3e4721cebe.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_01_jpg.rf.eb757e479d4cb8ebe6d2cf13200cef67.jpg
+
+Duplicate Group 86
+MD5 Hash: a80cf250fe72ff0841dd4df7c51865ee
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_02_jpg.rf.4a7a5c031a5390e8c2bbe71ba3d26f24.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_02_jpg.rf.1b38e188c6d3cfad2238e93b9d665ee4.jpg
+
+Duplicate Group 87
+MD5 Hash: 0263ae74a56c7d980033be1531bb3087
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_03_jpg.rf.2360a8cc26fb2ff07da76ea85e601c01.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_03_jpg.rf.2a7dab9a79897af26844ad69bddc8374.jpg
+
+Duplicate Group 88
+MD5 Hash: f1a77629b794b338561f130b36fef2be
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_05_jpg.rf.1d39990f74d28db92ef01b232f4d02c1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_05_jpg.rf.bbabd9f73ac81e25c92661ad54ce30d3.jpg
+
+Duplicate Group 89
+MD5 Hash: 728da6e774d0d25d3ec04720ce23bdc6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_06_jpg.rf.18c74a4a56acb3923e2dedd3851caa52.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_06_jpg.rf.4d82da0409017641c518359ca5349fa6.jpg
+
+Duplicate Group 90
+MD5 Hash: 100950d854b64ea5d8702a212720a91d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_08_jpg.rf.1afe8c8063761934be15f9d7b27263ef.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_08_jpg.rf.583f772b8b82efb65030cc9723de9cb2.jpg
+
+Duplicate Group 91
+MD5 Hash: f2ee1f297130bae1b89017501339d52d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_11_jpg.rf.515e69dde5a8934d269ee853f1811f8d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_11_jpg.rf.57ba52f7c0b6c53283d96010eebfbf9e.jpg
+
+Duplicate Group 92
+MD5 Hash: 384b55dc9a062555218e5e386b4065b6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_13_jpg.rf.56cd7f45d3285e423576725b911211b7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_13_jpg.rf.fc84f7db57ce7d183564f60afd9d97a8.jpg
+
+Duplicate Group 93
+MD5 Hash: 902db3deaccc370c02c8327e4739f99a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_16_jpg.rf.2d8b45e24b2a16778bfe5afbc0bcd890.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_16_jpg.rf.8fd4fdbc75f8aeadb836b569502b8692.jpg
+
+Duplicate Group 94
+MD5 Hash: 52d0f0bd87a1324b1cdf4fa12f73acf8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_19_jpg.rf.d962674a8da82d64198d07cfff3e8089.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_19_jpg.rf.3b52d801ec2392efeea187d83e2792fc.jpg
+
+Duplicate Group 95
+MD5 Hash: 9b3085ba0f051e5e6d72aa6c9201b550
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_20_jpg.rf.412d745e5966299de174bd032b9696ef.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_20_jpg.rf.6cc87328ba676c952e6640d81d7179d6.jpg
+
+Duplicate Group 96
+MD5 Hash: 69f81b857bc43341dcfc5598dc0a85ff
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_22_jpg.rf.51e8c486f6926bfc2a207d4de546d4ab.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_22_jpg.rf.d4548e3378297be321014c0d268ca565.jpg
+
+Duplicate Group 97
+MD5 Hash: 301f13471f8f142141a81381b9bce2a6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_23_jpg.rf.8775993ac9658cda73c582f90cc46a96.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_23_jpg.rf.cbbc1a00a7fdd54ca438af8329b35628.jpg
+
+Duplicate Group 98
+MD5 Hash: d12fee9ecbb7a9877c05cce1886c4ed9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_25_jpg.rf.7e3e53a6a544b4a7c3d2b8df73251ec2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_25_jpg.rf.dfc59d4ebedb489ce8a1ddfd80e56ea9.jpg
+
+Duplicate Group 99
+MD5 Hash: 5c3ad2316be16c46caa473f0810a8564
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_26_jpg.rf.c56c39fb8573fe8339946cdc09fc5cc8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_26_jpg.rf.765e5a7cf1ae3182eb459626edea990f.jpg
+
+Duplicate Group 100
+MD5 Hash: 965f413deebe2d4224b4b9b71e95cb8c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_29_jpg.rf.f1a18a8dff5211529b8fdac6e9fe2742.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_29_jpg.rf.c95d0265d479a71a45dd3980c0715622.jpg
+
+Duplicate Group 101
+MD5 Hash: 9b70c9ba663e400168893e3eebad0bff
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_30_jpg.rf.07fae721e87f04fcaacaef78aeb33057.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_30_jpg.rf.34c191108f3a0a083522a1d075fcaf04.jpg
+
+Duplicate Group 102
+MD5 Hash: 35157d831815617d83d20068f4ca6d11
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_31_jpg.rf.2000d5ad2793706fa75e7347343255c4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_31_jpg.rf.862f4c917a1dbbde5bd1919e43179b9b.jpg
+
+Duplicate Group 103
+MD5 Hash: 6abdc72c1d5821429570f6a8433a966f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_32_jpg.rf.062abc2891546c789725d456da302fd0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_32_jpg.rf.24b594fa4f4f3d2440f59a7852ff8563.jpg
+
+Duplicate Group 104
+MD5 Hash: 0ebb4db1bf5f67b7232e9daeb39bc5b7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_33_jpg.rf.87ed069377ed9a53c9041953ac4f6fcf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_33_jpg.rf.9aef375fb9dc621ad0c741868664db88.jpg
+
+Duplicate Group 105
+MD5 Hash: e7d32653f9bf9698d145da96f2720769
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_36_jpg.rf.7159cb999998e4db007aeb621f2b878f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_36_jpg.rf.9381b831cc8b6e17a9a022d2f9f29294.jpg
+
+Duplicate Group 106
+MD5 Hash: 27e486e77c310fb3948afe59b0d09995
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_37_jpg.rf.2dc06c3e0e48738400962efb712d110a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_37_jpg.rf.a41c510b24ef1a946360dc3a00a00e76.jpg
+
+Duplicate Group 107
+MD5 Hash: 212a1e306ec98f27987f84616dbd5861
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_38_jpg.rf.92d74e59813738ee8ca835f6923f7bdf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_38_jpg.rf.dc2f6f98489c262d34360eb114418fd3.jpg
+
+Duplicate Group 108
+MD5 Hash: dc5c28a22bd6e8b50ba6d5e8b9bf3d68
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_41_jpg.rf.3b03bf63615df08e157790b008f1f594.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_41_jpg.rf.a72c190b2567cc138734f528bde3ea3e.jpg
+
+Duplicate Group 109
+MD5 Hash: 63d1a54cb27770af4d9f1f0258acf9e3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_42_jpg.rf.bcd40882a67550078d42507f2e7241ca.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_42_jpg.rf.aef5168b8dddde15da37c3be9db2af51.jpg
+
+Duplicate Group 110
+MD5 Hash: 189afea1a766f04a69790708d91a0773
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_44_jpg.rf.d37bf7a816733ddb2d107346a9374111.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_44_jpg.rf.dafdbc0dc4c83f2c2295b34745f1cb59.jpg
+
+Duplicate Group 111
+MD5 Hash: 6b9789e2c9abc22e5b4e5c977db22ab5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_45_jpg.rf.2918891c37311ca0e3a884cf87fcedba.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_45_jpg.rf.4a0da8b9130103e50e6d90a0a1481392.jpg
+
+Duplicate Group 112
+MD5 Hash: ac29b3377bc8e207b6997682a7ac5367
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_46_jpg.rf.5ffa0fb784798dd83dbc896efb132048.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_46_jpg.rf.eef4a6cb6650c7d80619343e03f36538.jpg
+
+Duplicate Group 113
+MD5 Hash: 4f2fbab006663d0a7229f03137d20d49
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_47_jpg.rf.a316f5bb899db3eebb7bfbf9197152e1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_47_jpg.rf.c2ee57ea1ff694ae6b4edfbe7168060a.jpg
+
+Duplicate Group 114
+MD5 Hash: b1cfcca92ad5fa7e8433ede623cb576f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_48_jpg.rf.4b2befec94c9c818963e31752f235d13.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_48_jpg.rf.cc6704ff7600ee8b5c54c967bfb0ec83.jpg
+
+Duplicate Group 115
+MD5 Hash: 1e949e8aa1df6d7efaef9886faff1fb2
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_49_jpg.rf.5cf8d7e0c226b5482b925ef3b36b549a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_49_jpg.rf.def29cf5fce95f19c5378c83f4b311f4.jpg
+
+Duplicate Group 116
+MD5 Hash: 779893ecd2b426f22f55547c955b4164
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_50_jpg.rf.29d83695b971636ae83e3fdc6ea4a40e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_50_jpg.rf.e8f2d26bb7fffa08cf3c5809b481753a.jpg
+
+Duplicate Group 117
+MD5 Hash: 5af6baa2fb8fe079dbfcc69d2654475a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_51_jpg.rf.53b8a12fc2d2ea7e189b11a144277ff2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_51_jpg.rf.a0456067fcd6d46d461874acc909c25c.jpg
+
+Duplicate Group 118
+MD5 Hash: f05639049277083bd93fd3f60ee92e42
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_52_jpg.rf.54ae75028730e5f50588cade4074b297.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_52_jpg.rf.dc9870c646421fb0664fb01b9f0b881e.jpg
+
+Duplicate Group 119
+MD5 Hash: 7f35d8ac166272f096afed99b14c01b7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_53_jpg.rf.e239b9b4df04eb4afee5fe6c0d9c66a6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_53_jpg.rf.f252aac77471d45d3204114535d6f379.jpg
+
+Duplicate Group 120
+MD5 Hash: b4626b380da75349f2ef8bf84ba7bd7f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_56_jpg.rf.29a33282955f916647701bb98a24d6be.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_56_jpg.rf.7c1a67c7d583a803373f5fcd085ee914.jpg
+
+Duplicate Group 121
+MD5 Hash: b48efaea15bdc81d7467f214f01bb6b3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_58_jpg.rf.576f1a7b4d5a0bb72b92f060644db058.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_58_jpg.rf.328be7b4e020174e553a416c5db9e5d2.jpg
+
+Duplicate Group 122
+MD5 Hash: 81378d6c95d6e32343dfcfd74c5d0f57
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_59_jpg.rf.3b6c5fa10888cf0e3abbb340bf406f42.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_59_jpg.rf.834473cfa788aafed9dc56121b809ae9.jpg
+
+Duplicate Group 123
+MD5 Hash: f34064251c69f1db2fbf0554a50e4de1
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_60_jpg.rf.49c0fda974799e833859153b1732a59c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_60_jpg.rf.a7a0434ca479753093fef1a7ee6a675a.jpg
+
+Duplicate Group 124
+MD5 Hash: d65e250cbad528da22659ad9add91509
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_61_jpg.rf.70fc23097249122760aae430d2d32822.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_61_jpg.rf.b2fcbe903b863cc8a0f64f6a434a1c21.jpg
+
+Duplicate Group 125
+MD5 Hash: c9fec6f9a72bab33abafc259ecf9bf29
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_62_jpg.rf.5e52c69b818ab9a4dc5e5215d1f91690.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_62_jpg.rf.678d34901890dff28b61a1044c290d1c.jpg
+
+Duplicate Group 126
+MD5 Hash: d1cf7fdf909fadb874831f4f3e50c3d3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_63_jpg.rf.a78cb735284b10a966e698d1e25f35ff.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_63_jpg.rf.ccb5c243db81ef0db06040387ca61ec0.jpg
+
+Duplicate Group 127
+MD5 Hash: a27283d50e614152a10dbce4ea6c4c46
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_64_jpg.rf.22879330dee218af095539c8b292b15a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_64_jpg.rf.8bf9ebef98008f12c5f3680d7ac12b81.jpg
+
+Duplicate Group 128
+MD5 Hash: 93e382e228281c6b7ffdc893792e459c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_65_jpg.rf.1222c86f10eef3518524c7f57d534bde.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_65_jpg.rf.248ef3aeae780b70461463e82f88bcbf.jpg
+
+Duplicate Group 129
+MD5 Hash: 45e73829cebecfc6d88c22497bcf6e34
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_66_jpg.rf.2a242a041d8dd69437fe14b23dbea82b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_66_jpg.rf.5ce86fb405b61a52847e9bd0763f6dc7.jpg
+
+Duplicate Group 130
+MD5 Hash: 930fdc3bbdf646dc7957970c961910f5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_67_jpg.rf.195d6efa3e8342a4e85b056aec9698a7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_67_jpg.rf.f35f9122c0973d276531d0d90bcdce66.jpg
+
+Duplicate Group 131
+MD5 Hash: 36797d9178670ffef031f91acaf849a7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_68_jpg.rf.f9a4698905bcbd5c160930ef5645ab2f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_68_jpg.rf.ff95f0a8a47710feca606b9a62aa09c2.jpg
+
+Duplicate Group 132
+MD5 Hash: e33cace3eb902ccb6527acc3ff20b2cb
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_69_jpg.rf.d8034067718b2cc275172d8bda786d6d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_69_jpg.rf.5d26f1213e4f8a37b211daf526dbbfee.jpg
+
+Duplicate Group 133
+MD5 Hash: b4a87be15558e05b69f047eca4b6f04e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_70_jpg.rf.768254da01015a53ee37be8c2e692d38.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_70_jpg.rf.c78725014b6b26a74a26830459afa13e.jpg
+
+Duplicate Group 134
+MD5 Hash: d319f3ab436db5cec89b4f964287fba5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_71_jpg.rf.619119c412b944cd12182f8ff3c0e07e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_71_jpg.rf.8182e8562b40e7d17732e183640ffdb8.jpg
+
+Duplicate Group 135
+MD5 Hash: 7d73ed2915c65d5f7c498e2185998be5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_72_jpg.rf.e6267d629ead7f0ed9e2eb0bc947fbd9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_72_jpg.rf.9ebab486a265107d24741ba9dce7f941.jpg
+
+Duplicate Group 136
+MD5 Hash: 661201152aa117105fcd9d24c219aee7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_73_jpg.rf.0b966c12ef102148e24036213a5a1230.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_73_jpg.rf.db806314ea5e0dd84287fdc1b454ff0a.jpg
+
+Duplicate Group 137
+MD5 Hash: 4dc8da2567fb0bced4242cb0b6460acc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_74_jpg.rf.5c54c9f31058043fa56702aa557e4fe5.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Full Sour\Full-Sour_74_jpg.rf.70c852a83984c6cb2e09122f82278753.jpg
+
+Duplicate Group 138
+MD5 Hash: 90d3ba78c4584befb687ac83cb648d96
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\longberry_longberry_306.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\longberry_longberry_Copy of 306.jpg
+
+Duplicate Group 139
+MD5 Hash: e852be6c768e74f812606fc3ca97512a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_378.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Healthy\peaberry_378(1).jpg
+
+Duplicate Group 140
+MD5 Hash: 8a4ceab5b21af732db90813f0331bccb
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_379(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_379.jpg
+
+Duplicate Group 141
+MD5 Hash: dd60a194b69395cc1144a865e1f3c214
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_38(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_38.jpg
+
+Duplicate Group 142
+MD5 Hash: a00fe3c7b3739cf3ad99ef89476ba029
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_39.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Healthy\peaberry_39(1).jpg
+
+Duplicate Group 143
+MD5 Hash: 5fa064d4a98d38577dc541ce4f4fda23
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_4(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_4.jpg
+
+Duplicate Group 144
+MD5 Hash: 021ee05197bd916e4f87c466b77e61aa
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_40(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_40.jpg
+
+Duplicate Group 145
+MD5 Hash: 19a6c80d765c98cfba23d11d9f80ad1d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_41.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Healthy\peaberry_41(1).jpg
+
+Duplicate Group 146
+MD5 Hash: b35397d3966c4c5a62ae51fe2ea021a3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_42(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Healthy\peaberry_42.jpg
+
+Duplicate Group 147
+MD5 Hash: d5c21b2cebeddad5063b7891dcb96ce6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_43(1).jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Healthy\peaberry_peaberry_43.jpg
+
+Duplicate Group 148
+MD5 Hash: f34fdf0a7faae22f29fc2dc6bca8a2b4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_01_jpg.rf.86b9c6f99e1a0ddbde34bb5f2da421f7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_01_jpg.rf.b07da2d371e2365e387ce62d42053b0a.jpg
+
+Duplicate Group 149
+MD5 Hash: b9b80ba4eeabce8b4535676b21fea544
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_02_jpg.rf.2f272bc3ca6f4d22437b2401173bc475.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_02_jpg.rf.3779567a2af593acfd5e7389f78b8764.jpg
+
+Duplicate Group 150
+MD5 Hash: 4cc93c6c95e99df123a5984ec76b7929
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_03_jpg.rf.d171e506ceeee9b6deae458cab4ca4cf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_03_jpg.rf.8fe84b566c2ea10a41384bcbeecc5ee8.jpg
+
+Duplicate Group 151
+MD5 Hash: 9b7538559fd5a9dcb6fe80a6bcb2d4a9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_06_jpg.rf.a293855b0b1d03e5242637c3c55c6ee4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_06_jpg.rf.c6ac37329e692a3750183bfd17a5a507.jpg
+
+Duplicate Group 152
+MD5 Hash: 9762d5660a304137749b27dd145b1a92
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_07_jpg.rf.cc2c3ece9da491739d02cc020f5038e6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_07_jpg.rf.851bffa43d8aa316af434f20bda5c265.jpg
+
+Duplicate Group 153
+MD5 Hash: a29d9cbdfc97811736e744320e6fac09
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_08_jpg.rf.03161a6f4c466e6bdb8bcf12caa07839.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_08_jpg.rf.d0aa6af41accb8b59a4b672a2e4fac83.jpg
+
+Duplicate Group 154
+MD5 Hash: a0f2fc72bdf3c39f5a3237a73210a289
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_10_jpg.rf.97e08bf1cc366f4fac39fa3d0a1d026a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_10_jpg.rf.ab1c1c7392c3da4b464423367fbc284a.jpg
+
+Duplicate Group 155
+MD5 Hash: b73a270492d6d1636945a0e5e6102ab8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_11_jpg.rf.19847099ae836599ca13fbb0571fc0e7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_11_jpg.rf.ba1ce859cbd639220b19ef0a5beea30b.jpg
+
+Duplicate Group 156
+MD5 Hash: 53a03b2251cc98ab23975f93b59d1f1c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_12_jpg.rf.6239efe40289bd9d6f688a4b2716bb15.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_12_jpg.rf.a8820981e26071186e854236e1ed055b.jpg
+
+Duplicate Group 157
+MD5 Hash: 55a522bbc9e2fa04aee30dbbaddfc634
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_13_jpg.rf.1f73c0dc24941967b76940a31322cb63.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_13_jpg.rf.7ee3cd856ac16b792e6b00f3701b6a97.jpg
+
+Duplicate Group 158
+MD5 Hash: 1acf3937a1b1ad09070292fd6c8af44e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_15_jpg.rf.e36ca739e26eee9de6c5e85770c7c168.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_15_jpg.rf.f89ec164f3d0ae2d13ce64478e949237.jpg
+
+Duplicate Group 159
+MD5 Hash: ac678fe1cd715f0dd0135142dc62bcf3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_16_jpg.rf.40a38f8b9029d37235ddd97ce313497f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_16_jpg.rf.2f753e4e0ae0507a25ac062e25fe70aa.jpg
+
+Duplicate Group 160
+MD5 Hash: 5e3362483a0a69e6c403ba3caacf7046
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_18_jpg.rf.734f1db1092b386f2ac5a08c2c3c65e9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_18_jpg.rf.faa220aa194fa1b62fd2635de2c32a69.jpg
+
+Duplicate Group 161
+MD5 Hash: cce83d819192aa03dbcd5b6d3464b7bf
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_19_jpg.rf.5289a8772ea134e244308aa0f3375cca.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_19_jpg.rf.d1d35f06f0487de2255b24ad1d51243b.jpg
+
+Duplicate Group 162
+MD5 Hash: 4b96ecd62fd9d9550a013573222254d8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_20_jpg.rf.4312d16afb81804ba792c88af9fe1170.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_20_jpg.rf.bea867c1398709b2a34708affa29382e.jpg
+
+Duplicate Group 163
+MD5 Hash: 067da1b53094c60412801543e59eb78e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_21_jpg.rf.1ae621320cc6be75fc30af90dd43054a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_21_jpg.rf.daa4f51ca4cffdb75ee42e9d646a2e33.jpg
+
+Duplicate Group 164
+MD5 Hash: e62b20b6717d859c11502795746ef3f0
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_22_jpg.rf.4e691ebc9383010b69349724430c59eb.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_22_jpg.rf.fe16ab9c16c60bcc90d8f98458a06870.jpg
+
+Duplicate Group 165
+MD5 Hash: 971f5cfaf1f2f8f29bde0f536f680f2b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_23_jpg.rf.2428140bf43ee53e4b66ea7d4f586953.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_23_jpg.rf.8532b7cee024ca20ba1569c1b053ef5a.jpg
+
+Duplicate Group 166
+MD5 Hash: 8fa722f6134e36cf937fe6a0eeb5b86b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_24_jpg.rf.26cc95f2e06bb92e7be8a60ccfee966e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_24_jpg.rf.fbe88276b53427e23c049bb496222bb2.jpg
+
+Duplicate Group 167
+MD5 Hash: 6f47fa3ac67ce623cb06710c0a808459
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_25_jpg.rf.20b64b9274dc7dbdcff73d7a041e868e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_25_jpg.rf.54afb3eb49f1f3bce034e83bdc11c452.jpg
+
+Duplicate Group 168
+MD5 Hash: 297f7ccb6363bbadbd71df147c64f1d6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_26_jpg.rf.1db390793f8bd11febe4954c12134fcb.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_26_jpg.rf.98dbd452c920b4cb46f9fa9dc979892e.jpg
+
+Duplicate Group 169
+MD5 Hash: 73105de3c8ec94e24121252bebf82770
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_27_jpg.rf.e334df6901718bb46943b4f4a53e8efc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_27_jpg.rf.06cc0e0d55447bebecc3895d1b872a4a.jpg
+
+Duplicate Group 170
+MD5 Hash: 592dee1d9e061f357e0734b5b95f38e8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_28_jpg.rf.0baa4ccf3afb0c16f32020ff4971aa54.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_28_jpg.rf.677f3d8a3d55055fbad19dc485762120.jpg
+
+Duplicate Group 171
+MD5 Hash: 5dad4197d06e9a871932a3cba605294b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_29_jpg.rf.80d3ccb068e4779791637678d2218363.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_29_jpg.rf.b5184fc4ccc32fdca4a1d332b8d582d9.jpg
+
+Duplicate Group 172
+MD5 Hash: 128018a35b94df26f6f4d78449e447a9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_31_jpg.rf.7cd2e5a18ffadfcb9ef0fce975772412.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_31_jpg.rf.e8289455dcaf4d0b0c0d02a2c24b5ccf.jpg
+
+Duplicate Group 173
+MD5 Hash: 7754877ada81c0ecfcf88be688bcf9b9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_32_jpg.rf.1f6975de8dcff1088124eb0b22c4be3e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_32_jpg.rf.60d5caa429aecbeae66d2d9fe5ddb7e7.jpg
+
+Duplicate Group 174
+MD5 Hash: 83fec75119cc2f76492aae259646f298
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_33_jpg.rf.21d0dce6229f97002c6bb89c696e4153.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_33_jpg.rf.ef6bd80a42f8addc749fdc7fcb5bf476.jpg
+
+Duplicate Group 175
+MD5 Hash: 0d36db0d8b342ea1bddf0039c9da6ece
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_34_jpg.rf.a4878c9182fb43e12511f8cfa56e4d55.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_34_jpg.rf.b81761be433b51eaeffb3880a05dad13.jpg
+
+Duplicate Group 176
+MD5 Hash: 25a01e84d8609365a1021b915b085e19
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_36_jpg.rf.599647c4158dc218f7d6f4a548fe595b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_36_jpg.rf.e7c36ce5772a059b9cdc62c0e05edd40.jpg
+
+Duplicate Group 177
+MD5 Hash: 52de58d8a3a7894cb7addc31222c4590
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_37_jpg.rf.24ea69fe0c38990b245da58392bcd9c3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_37_jpg.rf.48e9b1cfa30adb992c234ab5f32338f3.jpg
+
+Duplicate Group 178
+MD5 Hash: 0d8beb2278209c523241d51321c166e4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_39_jpg.rf.0cc380e8d6fdbc1a09fa666932e10977.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_39_jpg.rf.63c608d80f8f01abb286f62816c5a331.jpg
+
+Duplicate Group 179
+MD5 Hash: e86641f3ef22f1b2756d10a6633cae8c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_40_jpg.rf.c027e38c40af1e7e45947160b1af89f8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_40_jpg.rf.ee573f49cc9f01582b535e4b1f01bcca.jpg
+
+Duplicate Group 180
+MD5 Hash: abd93c5dc5bd4b4c6e7dbd7ba961d013
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_45_jpg.rf.748974efa71dd921ea3ff046ccc44689.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_45_jpg.rf.91b12f7f2700ff1b1db90eb743fdd3cb.jpg
+
+Duplicate Group 181
+MD5 Hash: 872fd80a136d81c734c46b33648950a1
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_47_jpg.rf.545373dc5288263f34e4f0583e861046.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_47_jpg.rf.9a8a6341c78569a7f92e5d9a2ddd775a.jpg
+
+Duplicate Group 182
+MD5 Hash: 69b2d5d3cebf535189561d89e37cd0fa
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_50_jpg.rf.10f537723327ec1136c84b8ed8a5a0be.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_50_jpg.rf.2a46abd97d867534cbd7c397ccb16878.jpg
+
+Duplicate Group 183
+MD5 Hash: 5155a9e5c3943d3f5842b5d5d0747390
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_52_jpg.rf.9827e5c6307c4eca9cd2bdc51c21d39d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_52_jpg.rf.fff4f4b39bbca544a80c92373ab734a2.jpg
+
+Duplicate Group 184
+MD5 Hash: d4128b03e9c06e61fcf4f898820de7ed
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_53_jpg.rf.c90886525a7232746076ae7335a04e9f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_53_jpg.rf.fc62f106a6ca5eecdcbd91c1866d71e7.jpg
+
+Duplicate Group 185
+MD5 Hash: 63e78d3ff2fccc4911b16c615061d87e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_54_jpg.rf.2214112ebdde1dae58fcf538b6e74b8d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_54_jpg.rf.59951d6dd2b24d0ef542c49f56588914.jpg
+
+Duplicate Group 186
+MD5 Hash: dd226ae00cf4b11ceab0c1e78f77c04e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_55_jpg.rf.1329fad3cf45c56319bd2c4c1c8137f9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_55_jpg.rf.8c98f7c7f8945dd0ea40c79c20d5eaca.jpg
+
+Duplicate Group 187
+MD5 Hash: 7b6e6b82a9694d4a4be146aff094790a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_56_jpg.rf.58e485692c604889f9a5eea2a08d3563.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_56_jpg.rf.83bda86fdd88e317688136a680f5efae.jpg
+
+Duplicate Group 188
+MD5 Hash: 5a4d052fb1cd7b848421fc1821ae07f6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_57_jpg.rf.3b8317204e5bc210680943071521a05d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_57_jpg.rf.7966310d163631804feeb329320e5444.jpg
+
+Duplicate Group 189
+MD5 Hash: 4a9e067b8141e0ce4405af1a3fadd31b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_58_jpg.rf.783c1a587705aa05a8a30efac1f3f163.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_58_jpg.rf.ad82015580fb7ad5d9f2e6df2f7aaa79.jpg
+
+Duplicate Group 190
+MD5 Hash: 9d046ec24272f769a111bd757c40793c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_59_jpg.rf.59f812263fd6be1d74b355dba9c8fd01.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_59_jpg.rf.be69d43d2645555deca434a7ca261b2d.jpg
+
+Duplicate Group 191
+MD5 Hash: f0837fa11ea7ab80e9307029cb59eecc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_60_jpg.rf.7b7a9e33484d81568c7a5dc289537fc3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_60_jpg.rf.b998c38efcd8d79c4d7abfbcbed2a30d.jpg
+
+Duplicate Group 192
+MD5 Hash: ec57ea10b0bb4c5fd3fdf80bb0fd0e69
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_61_jpg.rf.8e5db981cfdd6b6c162c35e6241b938a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_61_jpg.rf.30b7cb59d8d4fd7bbd45f25ac9bfe466.jpg
+
+Duplicate Group 193
+MD5 Hash: 98d404593ff16dff848742d0645247ac
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_62_jpg.rf.9076e060748693d47330cc5aad500872.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_62_jpg.rf.e4b53d30a127c1767f72d3eb4eea8b92.jpg
+
+Duplicate Group 194
+MD5 Hash: fb4d7d3ff0f599fa55de7d74e71a3080
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_63_jpg.rf.79a480c445261b93d04d95055eee1ee0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_63_jpg.rf.974a963ef795287918c9f071dc09fc1a.jpg
+
+Duplicate Group 195
+MD5 Hash: de227f7346f4e6aef5839db143cd6caa
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_64_jpg.rf.610a7ca2e62d76f11754f37f7c692b58.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_64_jpg.rf.d96bbc47a7b0d219bba4c1a1c024b32e.jpg
+
+Duplicate Group 196
+MD5 Hash: 8f4f041ea81a5f99c74b10e2f41797a3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_65_jpg.rf.bd02846eba8bad421b6b590556ebec80.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Black\Partial-Black_65_jpg.rf.dd182ffe7807f3556a1d9f506d4026e7.jpg
+
+Duplicate Group 197
+MD5 Hash: c2ad2f47080418183f68fda83a85a082
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_01_jpg.rf.aa138b63754a7d854bdf3207ca007222.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_01_jpg.rf.b1bc17e54419e52c5c3da8df28d04a89.jpg
+
+Duplicate Group 198
+MD5 Hash: 1bd893830f44477f8c61f12da4a18d37
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_03_jpg.rf.300999b5ae1b396c7d23473a148a0d2b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_03_jpg.rf.c8b7bba7995c1c201d111884b5c63e4f.jpg
+
+Duplicate Group 199
+MD5 Hash: 1af9694a9476c8011bf144b02142dd8a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_04_jpg.rf.d56ac76a1c845862696fc4a1af1f9da0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_04_jpg.rf.e19f5a18e31dc190f24bd3a37f9c670d.jpg
+
+Duplicate Group 200
+MD5 Hash: 58951a1da16dd46b9521261fa17a33c9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_07_jpg.rf.9bb6319e213ff48c40321ad271de19d8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_07_jpg.rf.e02bc1d88fd14fc9b5ff3df336ea608f.jpg
+
+Duplicate Group 201
+MD5 Hash: 3ebfeda1e5f293600541a10a157a07de
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_08_jpg.rf.f5140413819821256633fb5a3ce4b026.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_08_jpg.rf.0a9be9c17a75e92b7b1fdc68f9ec5b49.jpg
+
+Duplicate Group 202
+MD5 Hash: 33d774a650fa5e2109f6b611057b1111
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_10_jpg.rf.5a42e555ef79a93128d704b66a8cc619.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_10_jpg.rf.5d89798a764ab35a4c8cb25c77e1db88.jpg
+
+Duplicate Group 203
+MD5 Hash: 2939ddbe6b2b58c412a6d7f24739dc1f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_11_jpg.rf.d307290f3be4fc8dc9ec3882b71ffefd.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_11_jpg.rf.2720eeb0fcaae9656b16f91ba5a4debe.jpg
+
+Duplicate Group 204
+MD5 Hash: f1dbc3276094e23074a0787005d6ef39
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_12_jpg.rf.5ee2d86727b3583d925e7c823a9ddb11.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_12_jpg.rf.d4c78887692cfdad2e0e68122205cabb.jpg
+
+Duplicate Group 205
+MD5 Hash: 3597d6b3e6f548ebbaeb303e2798b7b3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_13_jpg.rf.74695578ca9086cd7896ee6445c13ae1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_13_jpg.rf.6f13d316e4e227727859c02f0d88b975.jpg
+
+Duplicate Group 206
+MD5 Hash: 9983600308989df7a6b6e7e1b7adfa08
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_14_jpg.rf.3dab9b3fe8b9e9ddd1da4990cedd79d6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_14_jpg.rf.b6f6d2c64b82d803d6106bd74e198d9f.jpg
+
+Duplicate Group 207
+MD5 Hash: 41cbf271f2386ccb8b161e9c72b041e6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_15_jpg.rf.55d01bc3be0a79a70a5c001da3cac576.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_15_jpg.rf.03ec33cdd1d165e9d3eee2aad17bf420.jpg
+
+Duplicate Group 208
+MD5 Hash: 1afe8d9f6671b62d076d8f663404550e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_16_jpg.rf.ef66daa7f46e83dd9dbc410a271276d5.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_16_jpg.rf.2a821077021c7e0b03e7decd08dad0a4.jpg
+
+Duplicate Group 209
+MD5 Hash: 9d44da631066839a53acf4df637359c5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_17_jpg.rf.e8ab1b1803f3fdd90aec07e8c1eab9ab.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_17_jpg.rf.682cb7989188cfa1ba67f637886a561c.jpg
+
+Duplicate Group 210
+MD5 Hash: 61d0bc7b9b743bee32bb4eb21e8114cd
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_19_jpg.rf.0f6a2561b98cdfe0539662757e749d2b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_19_jpg.rf.5c9e672bc97a80662615dbcb088c6072.jpg
+
+Duplicate Group 211
+MD5 Hash: 7a0285afc75191a0eec21a2dbca25046
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_20_jpg.rf.6a35c734d13b33a66c00603591b975d0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_20_jpg.rf.641989ab2603f8a106b48111acdc323f.jpg
+
+Duplicate Group 212
+MD5 Hash: 7429ee97f0d1ca37088036e5156ab4f6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_21_jpg.rf.12d0ebae64599283f6700b2d3aa986f6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_21_jpg.rf.038feb9c345d953733f8e35eef02cec5.jpg
+
+Duplicate Group 213
+MD5 Hash: 296044a09e48b287232ee760a996cf2a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_22_jpg.rf.305ab79112b7e612a935ad526aea6de9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_22_jpg.rf.812d74423a30ca8ec88c162221273244.jpg
+
+Duplicate Group 214
+MD5 Hash: ebb374554fca93feefe2f854d13929e1
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_24_jpg.rf.7137eea11c49e21859a2088fdd1433a9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_24_jpg.rf.410ad9a92ec01175564349eda7b22692.jpg
+
+Duplicate Group 215
+MD5 Hash: 84a21c82007955d9c3f3b1ba22e5abc6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_25_jpg.rf.7519049edbcd371b37929dcc884a48e8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_25_jpg.rf.bec435bbcb553ebf37899e802dd8dbff.jpg
+
+Duplicate Group 216
+MD5 Hash: 2fc10bb81bc4cb92bedb175a62857c55
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_27_jpg.rf.405f06cec2df9d834cb27912142e9a8f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_27_jpg.rf.c78ce9579686bcc1811ac92fe04f6bfe.jpg
+
+Duplicate Group 217
+MD5 Hash: abdee7fca9ad041b6541251bf9002d8f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_28_jpg.rf.c1300804048bae7d0f784f406a2c8618.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_28_jpg.rf.d04d39cc9eb5fe55495887ebd4f35777.jpg
+
+Duplicate Group 218
+MD5 Hash: 96b2e6c165aef25efc04b0961423f254
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_29_jpg.rf.89313bb543df26bf81cfa029ad094243.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_29_jpg.rf.e1d31bd6fa7e9429f8b8604ced61b810.jpg
+
+Duplicate Group 219
+MD5 Hash: 5f9d402394c09775dff0a2639322f28a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_30_jpg.rf.6c61a96a6474a4a76d9b98b4935ee851.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_30_jpg.rf.6fc14e3ec4fcc763c60beb20d2a0dc73.jpg
+
+Duplicate Group 220
+MD5 Hash: 68d8d2b667f7170acb78fd47ab151e01
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_31_jpg.rf.0265100f4c74e247845897761c69bbad.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_31_jpg.rf.3d9542719a7d71ca38b36150fce77fbe.jpg
+
+Duplicate Group 221
+MD5 Hash: 4c00d2622dc0925e02d12050159b3884
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_32_jpg.rf.821359194308bc60cb99d920c9c01e39.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_32_jpg.rf.a32ecb73316c4e002af8379736408b15.jpg
+
+Duplicate Group 222
+MD5 Hash: 1b502abc7f2e022e42df10eaa6aac9dc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_33_jpg.rf.8465723bb21ef68eef33e168302e8d4e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_33_jpg.rf.5826fa1a3e37e207ebd08af13a6e1d00.jpg
+
+Duplicate Group 223
+MD5 Hash: 1651b07e917b02bc10748037a756fedc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_34_jpg.rf.2b5bc52d28d2551da30afb2a1f1bec11.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_34_jpg.rf.5bd904e4792a239e28b0bb0917730e5d.jpg
+
+Duplicate Group 224
+MD5 Hash: 96ff32ea08e470cc426b32d83f4f9391
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_36_jpg.rf.91ef071b9f84f3c0951981dfc3eaffa5.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_36_jpg.rf.f2a33a8ec162ca442503ff83878db7a2.jpg
+
+Duplicate Group 225
+MD5 Hash: 83e6735c49ef665fc138bd043d5665c6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_37_jpg.rf.620371b72e77d1783137a0470f8491f2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_37_jpg.rf.ac583f6c9b0837122bce95645c7e4530.jpg
+
+Duplicate Group 226
+MD5 Hash: 641da0c2b43d560e40307a3805753b7a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_38_jpg.rf.a1fa04d6b676e99666608d436412bd71.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_38_jpg.rf.e393de72b75ce82d8621fb7f3980b605.jpg
+
+Duplicate Group 227
+MD5 Hash: bf6757afa7f1bddbba8b9fd67600af72
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-sour_39_jpg.rf.3e286a4e7683b2f6c069a8e5252a917a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-sour_39_jpg.rf.6f05d95b14397c3a061212aab880fe93.jpg
+
+Duplicate Group 228
+MD5 Hash: 7a380499e2c090c6a387877ce046fe8d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_40_jpg.rf.b0133bd68fa32da49a6398219d058f19.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_40_jpg.rf.1bb8e77e73bb78f15126348fac75a15c.jpg
+
+Duplicate Group 229
+MD5 Hash: d3c4599468c826e56f0fcb0383796ec3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_41_jpg.rf.b0a3f20830aaf06839cc35706533d4fb.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_41_jpg.rf.60f237c6b1619a013f9f24fb85bb8757.jpg
+
+Duplicate Group 230
+MD5 Hash: 74dfd404193605cf2ee8893f15984cee
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_42_jpg.rf.5901e969583ca42a9e7fcce7860b67ca.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_42_jpg.rf.ebf08f6805592f5b75d76c878fbc8f49.jpg
+
+Duplicate Group 231
+MD5 Hash: 48f77da16b885403b78383542f499a06
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_44_jpg.rf.3512780cb1e056e1a2ab8a3944b116f7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_44_jpg.rf.3d8cff9ff3a1d49b05afab436d32393f.jpg
+
+Duplicate Group 232
+MD5 Hash: 67b664d1deabe81fc67ce74d3fd1e999
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_45_jpg.rf.0a6b92b2dc215076209bdfcdfb60b6de.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_45_jpg.rf.b5aa92f35b881149929e9d5296d46352.jpg
+
+Duplicate Group 233
+MD5 Hash: d6fe3b8f8b9b64a8a64da74224e42dd9
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_46_jpg.rf.e1c3dd49e9298c9078362961476d6e95.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_46_jpg.rf.c35007df10b93435b949eaf56d29edcd.jpg
+
+Duplicate Group 234
+MD5 Hash: 94ba1c5859e6b5bfef048bb04017d71a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_47_jpg.rf.befa88cdc4e5b25800f57b66321e9ea7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_47_jpg.rf.c3dd1df4ec35d8ee4c92dec6479f90bf.jpg
+
+Duplicate Group 235
+MD5 Hash: 9bcfb21f167aab2581cb0c68f832de4c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_48_jpg.rf.3cba904b8196c051084d007bc900da68.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_48_jpg.rf.c60cb3569ae4ad2d7f5ee2f62cec67bd.jpg
+
+Duplicate Group 236
+MD5 Hash: daba5ed30ce1a815a2e7453ebc121571
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_49_jpg.rf.60426f4a551ad62dd09f589852d84d58.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_49_jpg.rf.befa4587c9f07c4b8d37018c9cc08f09.jpg
+
+Duplicate Group 237
+MD5 Hash: b0a28c06ffe7734198c2282307f2c1d4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_50_jpg.rf.9614dd93a4f55325d4d88e4a7a8d4c3c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Partial Sour\Partial-Sour_50_jpg.rf.b7df83781818f9f19e70ae9463ce4b0e.jpg
+
+Duplicate Group 238
+MD5 Hash: c933d862cc31efc8b718a3accde14156
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_03_jpg.rf.873669e570fe8de8b6a42efd7751aad1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_03_jpg.rf.fd4d4e4d2d0927b7ba05721bb901f613.jpg
+
+Duplicate Group 239
+MD5 Hash: a1fe0aad1ffbcd72ca9b4653843d017a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_04_jpg.rf.6428d3a1cd62a5795314207718994082.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_04_jpg.rf.797a917d8f754aab3f56b7e58390c260.jpg
+
+Duplicate Group 240
+MD5 Hash: 87a1126063c87f04339ba0e44658f879
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_05_jpg.rf.28018e597e80b70cfe9b4229ff632af1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_05_jpg.rf.9810f4677315f99c8609c6ad1929e554.jpg
+
+Duplicate Group 241
+MD5 Hash: d1df139e638c799363a48f0bf55b0836
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_06_jpg.rf.75dcea2989a41263044abeecb008efbc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_06_jpg.rf.d137b21987df222c67cd46b0a6b72966.jpg
+
+Duplicate Group 242
+MD5 Hash: 8e0d87d9e5c00e071df16b49d4d03228
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_07_jpg.rf.39ce3f362a5edb621f1a76f726a94f81.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_07_jpg.rf.e01ff435c3eb702ad0fdc6d32d5d1bf2.jpg
+
+Duplicate Group 243
+MD5 Hash: 0841c69bebdd60d35f1db3732649bb34
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_08_jpg.rf.21c56640e08cc4d2d7a84ca09fb0a429.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_08_jpg.rf.623120915b92d80ed680314769046a74.jpg
+
+Duplicate Group 244
+MD5 Hash: e1fc9f6cade05554853a3c22bec0116d
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_09_jpg.rf.2ffa92a26888262894270a82eba0a33c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_09_jpg.rf.3788ff2aa5c3209732f01c8a4facda79.jpg
+
+Duplicate Group 245
+MD5 Hash: 6436b35fa11e1d5053f16613ad1b5263
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_10_jpg.rf.a63d985c10ea8a4f7e8d3ea1cbe58b09.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_10_jpg.rf.f71fe3e1f3f08cf7b0b493b187645b2f.jpg
+
+Duplicate Group 246
+MD5 Hash: d0834aef57f9e9f518035647b8902218
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_11_jpg.rf.172e065c1f03bfe9e7a3ff4d088e7e2a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_11_jpg.rf.ef40f823642e2c2ffd35e212d9568067.jpg
+
+Duplicate Group 247
+MD5 Hash: fc873f53a2350566566f73a8010307d6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_12_jpg.rf.8ae2afecbb9c07d78bb28d44a51d21a7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_12_jpg.rf.92048437ad54084020516d5e6da3fac3.jpg
+
+Duplicate Group 248
+MD5 Hash: c68eea8575a10a77a8d20648278502d6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_13_jpg.rf.52da05efdd1ad18541c7ed8b87b43ef4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_13_jpg.rf.ed6a42cb5cffb4d9a82fddd3081719c0.jpg
+
+Duplicate Group 249
+MD5 Hash: 7e179b49e399810a21e9d34479b15b7f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_16_jpg.rf.0296631eb55a157ba0f494a74beedbdb.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_16_jpg.rf.0a7df441b3ea5b0dd1851f67296f3bf4.jpg
+
+Duplicate Group 250
+MD5 Hash: 5c96381f8c97aa09d98e3353fee35bd1
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_17_jpg.rf.18113ed2a72893ede36c9a8f914517b1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_17_jpg.rf.b5238f0b0e639d734f7843b5765ef44c.jpg
+
+Duplicate Group 251
+MD5 Hash: c17dfc630ec10b056646dd4dd033dfa6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_19_jpg.rf.0cd6eb259f74e3946cfcf14b26022342.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_19_jpg.rf.8ccd1624ba24e31436b3bf3f023c736b.jpg
+
+Duplicate Group 252
+MD5 Hash: 898f089a27b5eb367fa9a0d361216f37
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_20_jpg.rf.d8836e7d686a81032e47e30bdc31d727.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_20_jpg.rf.20ed01e074a5c1b16036f105a54ae119.jpg
+
+Duplicate Group 253
+MD5 Hash: 7872583eeeba6b2b86072a24346b71eb
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_22_jpg.rf.22b665e1fcb8da230ec7a728f5e339a7.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_22_jpg.rf.9478c86f3f0d4d779dd11f1b4fe49e81.jpg
+
+Duplicate Group 254
+MD5 Hash: fdda63afa24680390ca1b432970779ab
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_23_jpg.rf.5949c061d7ac82537d9f2eb7289706e0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_23_jpg.rf.f49b452729ef14183b956bf936438a08.jpg
+
+Duplicate Group 255
+MD5 Hash: a1e5761259898fcdb4e8d324871c77f8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_24_jpg.rf.f9d5ce6ff8252a5b760ccf1450006198.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_24_jpg.rf.09a85f6e3c7278badee83d27d12536c9.jpg
+
+Duplicate Group 256
+MD5 Hash: ecddb4fd286c6f0caf4b4d2c04b3e40f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_25_jpg.rf.de8cefd0f4b2dd9be89fad872cf570bf.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_25_jpg.rf.c40e335655bb3f02830a7551274a566a.jpg
+
+Duplicate Group 257
+MD5 Hash: d6078d4db5a7d8257e1784e5d6ab82c8
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_26_jpg.rf.76dfa7ca5da7d644bb04dc978e0488d8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_26_jpg.rf.1e93d0e2371e44c8d692b880a32bb9b8.jpg
+
+Duplicate Group 258
+MD5 Hash: a1311a6416c4972fa30fa58b42f82e6b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_28_jpg.rf.0677a8a362f3fd60e5024dc1cbacca51.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_28_jpg.rf.c8c2593c1c07954c2eda5395c11af864.jpg
+
+Duplicate Group 259
+MD5 Hash: 598cd01838e6f3d45c85e56dafbd60f0
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_29_jpg.rf.c5ab6bd6f492673ffd43394603753ed1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_29_jpg.rf.78f068674560ded045ddbaa3efbf08a4.jpg
+
+Duplicate Group 260
+MD5 Hash: 2af02addcba73987fba30ad83cec8df7
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_30_jpg.rf.e6a068146c5d7cc94a81819f4c22e472.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_30_jpg.rf.bd83a0291da094b474aff4d5e98ae879.jpg
+
+Duplicate Group 261
+MD5 Hash: 299a197a75ee6f13ab9d9e98a11c68dc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_31_jpg.rf.dfa6005a336a4c42aafcb06a70c8c689.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_31_jpg.rf.7e061b3b370a83a8e6f641d72914c3c5.jpg
+
+Duplicate Group 262
+MD5 Hash: 6ce6126e33478d998fb67336acaabc61
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_32_jpg.rf.00469e0bac0af3a28855c1a492578c69.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_32_jpg.rf.41a93256544807e73ea620ce9595984d.jpg
+
+Duplicate Group 263
+MD5 Hash: 12885f1b805051b42b6fc82892a0fca5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_33_jpg.rf.2d59f22c3f821c3593da0e915dd29d63.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_33_jpg.rf.dae5f1684bb127888481deba89b7c346.jpg
+
+Duplicate Group 264
+MD5 Hash: 8cea53ce8b282df7bcefcc1c9911d6b6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_34_jpg.rf.023f2efb93b28f232b476e2500532403.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_34_jpg.rf.4f1115f87e02dae660ed5f5996ea3774.jpg
+
+Duplicate Group 265
+MD5 Hash: ebdef73c13df14dd2f4e7fa0e710fa04
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_35_jpg.rf.2d31c37da9b9e03c032aba76ae0b8e70.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_35_jpg.rf.62be4f4c11b26f6b5242525165546f91.jpg
+
+Duplicate Group 266
+MD5 Hash: 6bc6fcdcda6c77d0acee5d965926c725
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_36_jpg.rf.1d73dff0bd26996ff14c987cb1f4e7c0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_36_jpg.rf.d2d6beb2dcf17aaa3e4f6be3ab833322.jpg
+
+Duplicate Group 267
+MD5 Hash: 55f27edde92946ceddcfa0fac3ba5cd6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_37_jpg.rf.79add77ed9a28e8ef007be1d4411964a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_37_jpg.rf.ec03c7cf530f82b008ae398d87556374.jpg
+
+Duplicate Group 268
+MD5 Hash: 62f05150bb8b4b96c9d55604a24a2f67
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_41_jpg.rf.792c268f897f4b210be272ef56d7cd1b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_41_jpg.rf.bcbcd1613f240ada112753c08493f72e.jpg
+
+Duplicate Group 269
+MD5 Hash: 6dd97ef2b60278c71f083da296c718e3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_42_jpg.rf.0f3e05f283726b408dfb9b6e7a7aa0f1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_42_jpg.rf.cb340113b532277a8e626aa1b521599d.jpg
+
+Duplicate Group 270
+MD5 Hash: 9ad6305e5a6f814f04ec152ad33b093b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_43_jpg.rf.5b03bc98e5c583ed26d3d555b0643f82.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_43_jpg.rf.ed1b80af8cd63a1a938dbc7449ae61a7.jpg
+
+Duplicate Group 271
+MD5 Hash: dc65e391e1bf3d25c9a72fdbb2365bc6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_45_jpg.rf.fb187cd3db58c52bd608d32c1b93ac7a.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_45_jpg.rf.4e1ff550ae0b47b9a9f6cb4644c556c8.jpg
+
+Duplicate Group 272
+MD5 Hash: c4407a4327b2b96bf941e41d6b460936
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_46_jpg.rf.1c469ac1c2afca7faae3ab2cacffc558.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_46_jpg.rf.3a949fa440597ef62923ee240308afcc.jpg
+
+Duplicate Group 273
+MD5 Hash: 7f3e2a1d8ca8f69d74e2e9d7badbe494
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_47_jpg.rf.2d48eb8bb7b449999762404c555698ca.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_47_jpg.rf.479469ef0313063fb8a27d300646218e.jpg
+
+Duplicate Group 274
+MD5 Hash: ae147b60255a5276cc176ad9808c5794
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_48_jpg.rf.170bbc8281e411c599f80eb4fc2ba663.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_48_jpg.rf.9445996e48db0e6159e4245ec8dfbb02.jpg
+
+Duplicate Group 275
+MD5 Hash: 1e3e376823cbe6cffa8208846f0400fa
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_50_jpg.rf.2406113acddf852a89fca6b507f3f100.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_50_jpg.rf.735e0ccd3f58f2b9e276b3d522682153.jpg
+
+Duplicate Group 276
+MD5 Hash: 1e1b6d8439b46cdf2c3e298f63c89466
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_51_jpg.rf.0ff9b0e898c15f80aa316ebeb7b11dfc.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_51_jpg.rf.0a844b76102a7c5fb3b5bfb901f8df79.jpg
+
+Duplicate Group 277
+MD5 Hash: 9a79fb602e139be93a288b643b194405
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_52_jpg.rf.0fbae7d3d79d407e33018888a05c86c3.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_52_jpg.rf.b165377528da0ca82a6f1a1b1f50c38c.jpg
+
+Duplicate Group 278
+MD5 Hash: 9067ebebba188fa87becbde404bc04ae
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_54_jpg.rf.8d3a9573c4fe6811578196bb66e88fca.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_54_jpg.rf.aebe1b1defcd7c8a2fd4a2672d181218.jpg
+
+Duplicate Group 279
+MD5 Hash: 1655286ab2f0c9907fa8ac3577bcebb6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_57_jpg.rf.0dc722da5dc261e73c0292164712aca6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Severe Insect Damange\Severe-Insect-Damange_57_jpg.rf.59790b73fc70f3dc699c714c5289ca43.jpg
+
+Duplicate Group 280
+MD5 Hash: b3046ed8b725bc465a3b8a8c7f90737e
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_03_jpg.rf.9c87466279643915035105e4360dba18.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_03_jpg.rf.8413e12ce5ae37cf31135ff0c52a992d.jpg
+
+Duplicate Group 281
+MD5 Hash: 6e244b2f358b0448bb902ba85c111493
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_05_jpg.rf.aba99d074ad7ec7d63a15a17d2e2e94e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_05_jpg.rf.7ed42dc824f7e62c23ab6174a9d962e4.jpg
+
+Duplicate Group 282
+MD5 Hash: 3fcc8d4d2f477c04a548f719c6f18490
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_07_jpg.rf.1968c74faba746ccc2b4318b5e27bb60.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_07_jpg.rf.89527551b5db73ffe580fee7f1e24150.jpg
+
+Duplicate Group 283
+MD5 Hash: f8187d8071464800d4ba0e7a4c07cc1f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_08_jpg.rf.4c48277d3b620088a345994a62a012ce.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_08_jpg.rf.7312728308389c7090d7a473012341d6.jpg
+
+Duplicate Group 284
+MD5 Hash: 3908a3ae0e71949f2fb9224bab44b19c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_09_jpg.rf.2206ef205edbc10e17bb84250203ddec.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_09_jpg.rf.97576f69d48a81ece03b36de949305b3.jpg
+
+Duplicate Group 285
+MD5 Hash: 0d12c58159db3cd577f60673156d303a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_14_jpg.rf.14fb67d836b36924e6de49a6a38c2474.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_14_jpg.rf.da54442317b1ddf8c0e2f1e2c951d534.jpg
+
+Duplicate Group 286
+MD5 Hash: c18daa820c5653aefd75969c17dc46f4
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_15_jpg.rf.3289240e5c4d576cbb1a388bc3fdecd0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_15_jpg.rf.8f7a343e20805062981901eba67684eb.jpg
+
+Duplicate Group 287
+MD5 Hash: 2e307ede0a94b4bdfb97f41fd093b2f6
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_16_jpg.rf.7c52cccb66de881ebd9cc3a884259ec8.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_16_jpg.rf.af80d3aaa6e0a7e087e3906e7cd786ad.jpg
+
+Duplicate Group 288
+MD5 Hash: dfe6671ca9880a57ecbf5d43364dbf3a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_18_jpg.rf.88619d5ffe55db3f1ca3f28313279b97.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_18_jpg.rf.06bbc3307859f605cc87cf51669e898c.jpg
+
+Duplicate Group 289
+MD5 Hash: 46e98769e0032dc3b06b49e57e4960be
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_23_jpg.rf.82fd90603d44eab914a7a80124f890aa.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_23_jpg.rf.47b999de7d5168963b1b5b33e2a0dc57.jpg
+
+Duplicate Group 290
+MD5 Hash: 4448d2f0621ddebb557c2e7c351cfa02
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_26_jpg.rf.8d25be60531c4f4dcd11ec2e15bf9fe4.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_26_jpg.rf.03a462c7f730609521e6accf12055dc4.jpg
+
+Duplicate Group 291
+MD5 Hash: dd79920cacc14d0faff75364071fd642
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_29_jpg.rf.46f19af47136309aede8c1a1b5cc36a6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_29_jpg.rf.db2f2d08c0107f8b5cb26f55a87afe48.jpg
+
+Duplicate Group 292
+MD5 Hash: 710639670fbf319c0632723d088ddcea
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_30_jpg.rf.3a0cd6366df43f216331dc7ac3951f8d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_30_jpg.rf.e4f8297c85dd7a1b1788e7cd3fd3d920.jpg
+
+Duplicate Group 293
+MD5 Hash: 5851ec1f49d68b2fbffa52afcb674466
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_31_jpg.rf.f96e5d7d5210d71fd674806a79a8bab6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_31_jpg.rf.d08010633ee6356ce15110fe385e3b00.jpg
+
+Duplicate Group 294
+MD5 Hash: 8a1cde07641133c553147769d5ccc256
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_32_jpg.rf.50c5648748576ec60b8c0f9510928d4d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_32_jpg.rf.5768f9d6b10f62eb5b324b806ae5457e.jpg
+
+Duplicate Group 295
+MD5 Hash: cd2a9d47452c5273fe45e89d58e64741
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_33_jpg.rf.79f37a9363ef3bb309672aaf6c0cb841.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_33_jpg.rf.b1fb40d4167687dd8937f7fa98bdc323.jpg
+
+Duplicate Group 296
+MD5 Hash: 51f4474078f3d6d552b008d2af00318f
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_34_jpg.rf.6a0566deaadb55e8ce5a02f7846cb33f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_34_jpg.rf.cff35bdf47e7124bb0bd1d93c414b388.jpg
+
+Duplicate Group 297
+MD5 Hash: d743a18e645badbb799157f8b5457aa3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_35_jpg.rf.8704b7b27ef0880d4a591a4ae087d849.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_35_jpg.rf.fddee7113eaf6f45b60ebac071140069.jpg
+
+Duplicate Group 298
+MD5 Hash: 5bb34174601a3a2188fd478eb0645393
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_36_jpg.rf.8a5227660ad13962e75e22ad47439d7d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_36_jpg.rf.b44ff96447d5077de3b40dbe502e738c.jpg
+
+Duplicate Group 299
+MD5 Hash: 5da3f52b3bacc2302126d233c6673fe0
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_37_jpg.rf.259f5e40724c7a7343b357c54ab28439.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_37_jpg.rf.4032c012b870d0e23c7eb5a81e80b587.jpg
+
+Duplicate Group 300
+MD5 Hash: 7372bdbe9195f768887008a5baa58cef
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_38_jpg.rf.85e23d2cab317220c71318b8c4898e31.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_38_jpg.rf.dd15d7b2d7909295697e0b32c9820ff9.jpg
+
+Duplicate Group 301
+MD5 Hash: ab9d10b72717fa00094f4a7535c15ade
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_39_jpg.rf.2bbb5ed14ed137e73e173f4f10e6531f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_39_jpg.rf.dbcc276f9037431ded3482de89df0530.jpg
+
+Duplicate Group 302
+MD5 Hash: b1deb43029a2a7a282281f7032be4bd5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_40_jpg.rf.0bb8c3fd5d825d1615ea9855b4ed905d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_40_jpg.rf.2e842d45d84b00f114c2b81047efb343.jpg
+
+Duplicate Group 303
+MD5 Hash: 54a7cde0c4e7e7b4e499f1df08293bf2
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_41_jpg.rf.2782a1012292e96689924c05f3fbd69d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_41_jpg.rf.6550d1f9804b4964f3da06718349c20a.jpg
+
+Duplicate Group 304
+MD5 Hash: 183865e8e2d74606ea5b2004959568f5
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_44_jpg.rf.3a803802ce89853d5e695f1f07ae65d6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_44_jpg.rf.fcda7219a1e9038e0ae111b461edf7a9.jpg
+
+Duplicate Group 305
+MD5 Hash: 7abd191494561f8306d904cc398c5f8c
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_46_jpg.rf.74643ab4a49bb86bcf183d9d7ca3d139.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_46_jpg.rf.f2c7acc5f28f9d35b00d6a81b8d9f5bf.jpg
+
+Duplicate Group 306
+MD5 Hash: 6877d7317a819378b009679d8a510bd2
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_47_jpg.rf.66f36057b6c99ff3f3cdb125320930a1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_47_jpg.rf.99640e162ca37e2015f2ba5d6020ea24.jpg
+
+Duplicate Group 307
+MD5 Hash: 47e88532f68f6428eaecdb41a1322877
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_48_jpg.rf.c7e30b183aaeb068fa59030b06bf5cf1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_48_jpg.rf.57b9067266e5e37a25acac9a6614c65e.jpg
+
+Duplicate Group 308
+MD5 Hash: b1e98bcacf912417b6e42da6d8d5f251
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_49_jpg.rf.61847d7f735d7924c05b71b4e963f92e.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_49_jpg.rf.7537408936d7896e216dc21da9c9d0b7.jpg
+
+Duplicate Group 309
+MD5 Hash: 002bda98823a143f32aec8154674d103
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_50_jpg.rf.75acdc4f0e2a4a5bf169588ff207e8a1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_50_jpg.rf.e0c9d90cdeda0c2124ebeb4b44a6a54d.jpg
+
+Duplicate Group 310
+MD5 Hash: 13a778616fef3b1b985004a510743b4a
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_52_jpg.rf.deabb27442c1b4ca4426a39fcefaf158.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_52_jpg.rf.e6728265ba8570cb447ff417eb3cffbc.jpg
+
+Duplicate Group 311
+MD5 Hash: fbd0ac5a9fdcc3ae0ac3102e606b80dc
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_54_jpg.rf.46f2deb37e16be465fc946512b5889b9.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_54_jpg.rf.1f9fb824fe9934504d9281f1b1a84769.jpg
+
+Duplicate Group 312
+MD5 Hash: 02a44c05ac0a6162a2ed68dd42728198
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_55_jpg.rf.2c3aa8a9b4a1842c9719367bf30ec7f1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\train\Slight Insect Damage\Slight-Insect-Damage_55_jpg.rf.5cd51595212c8ca52285f7a5d5f817a4.jpg
+
+Duplicate Group 313
+MD5 Hash: 425e56b1f7b57b813fcf51f2bd4d2c72
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_04_jpg.rf.31dc20a2d078ebf8f8227745281f582b.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_04_jpg.rf.dc122b2f6157992e0a30f183b19eb695.jpg
+
+Duplicate Group 314
+MD5 Hash: f4d57e6fe22568d4d40cecc94bb2d147
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_18_jpg.rf.bc99257bffa0263e11aa7bab03e18729.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_18_jpg.rf.c2b22a97ee4db630704f881b31272835.jpg
+
+Duplicate Group 315
+MD5 Hash: 34ac6449c70dbc06217f5836b890db40
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_27_jpg.rf.b2273388cfccbcd0e754b5d972bf673d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_27_jpg.rf.d8aba73b94b155816f7f5979452dae92.jpg
+
+Duplicate Group 316
+MD5 Hash: 14ef49dee9b3c41ca7cafcbd3653db21
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_55_jpg.rf.2f5b673247c403fa8309e356b63e688c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Full Sour\Full-Sour_55_jpg.rf.b4e21ff32d6ed0eb6e52c287bf9d1189.jpg
+
+Duplicate Group 317
+MD5 Hash: 4f284ab41a6ba8c1991099018db1eb10
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_04_jpg.rf.4e151a8f9e20568fb7afbd00ace46902.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_04_jpg.rf.cfd9075f73c3f35a970fadca5ffc4a83.jpg
+
+Duplicate Group 318
+MD5 Hash: 181e53d7f70eefb248452acf44dce991
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_17_jpg.rf.3c5e797e322cca9c764c287bf94be509.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_17_jpg.rf.ede7d1476733a99587af1ed08bc06344.jpg
+
+Duplicate Group 319
+MD5 Hash: 3740582ec54008806ff644e981d5fb19
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_46_jpg.rf.abf9cc89512d807cb34979733a62256c.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_46_jpg.rf.f034c310a55644d7b3933f0f3d69c98a.jpg
+
+Duplicate Group 320
+MD5 Hash: db114cfbdda7065ccd603762f50a9097
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_51_jpg.rf.52271af0698d39ae06aaa47c4ad55800.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Black\Partial-Black_51_jpg.rf.d78e7f5adeb15d24965f3bff8926502d.jpg
+
+Duplicate Group 321
+MD5 Hash: 539b50bbc229344e959a9550d7e8d42b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_05_jpg.rf.341ffbb4015988e6caa6618287c261d0.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_05_jpg.rf.c1dc7d6adfc953ebbbc080e7c009e9db.jpg
+
+Duplicate Group 322
+MD5 Hash: 0b456899e9e5d365ea797f72307cc464
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_26_jpg.rf.02637d2437be6f11d568be1fee06ff91.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_26_jpg.rf.d0e3e4899af9c5b2decd60b4ce2589d9.jpg
+
+Duplicate Group 323
+MD5 Hash: 39eb7153fbb439455784698f6da23020
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_35_jpg.rf.9bd3dc231793b1ae75aa8e70416e9692.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Partial Sour\Partial-Sour_35_jpg.rf.d78433ac330415697991037675ba1e34.jpg
+
+Duplicate Group 324
+MD5 Hash: 4baac91622b73659b7f2de5005791c41
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_15_jpg.rf.af9990f393aaea911b2ab46306b0347d.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_15_jpg.rf.b115a41be4d74e1500034f33a2c877de.jpg
+
+Duplicate Group 325
+MD5 Hash: c26e0b693bf392b99b6c158e360757a3
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_21_jpg.rf.40c494ca4cc06fe41be1c7c06b5103bd.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_21_jpg.rf.e40a0a0dcdabae5a52d617eb68ac9920.jpg
+
+Duplicate Group 326
+MD5 Hash: 9995ffbcc497ff5c7f497d9aa84fe859
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_40_jpg.rf.3f0872353fb717afa67794d7b9a4633f.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_40_jpg.rf.6408421ac3cc993b02cc22d981049998.jpg
+
+Duplicate Group 327
+MD5 Hash: 65d69a85d4f49d9a2e570cb38f95fe21
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_49_jpg.rf.996c5dd977674bbfefcdc14eb18b2fc2.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Severe Insect Damange\Severe-Insect-Damange_49_jpg.rf.e7cba87b1b602b4519714b97240142d9.jpg
+
+Duplicate Group 328
+MD5 Hash: f2beedb0aab7dc35467319d941bb18ee
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_20_jpg.rf.6d7e7cc61e6fb675583868aeb9c0c8b6.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_20_jpg.rf.d085f15b375b5704f5a7768b19a8d649.jpg
+
+Duplicate Group 329
+MD5 Hash: acd1f64f1f846552de658778ace1f31b
+Number of identical files: 2
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_43_jpg.rf.77916de431aded165569afbbcb4335b1.jpg
+  - C:\coffeebean_MP\Coffee Bean Defect Detection.v2i.folder\valid\Slight Insect Damage\Slight-Insect-Damage_43_jpg.rf.fa18994d93ddb9a8bc291056f99ef1d0.jpg

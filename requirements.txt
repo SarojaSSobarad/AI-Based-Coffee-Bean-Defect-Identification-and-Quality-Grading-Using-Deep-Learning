@@ -1,0 +1,55 @@
+# ==============================
+# Coffee Bean Defect Detection
+# Requirements
+# Python Version: 3.10.x
+# ==============================
+
+# Deep Learning
+tensorflow==2.15.0
+keras==2.15.0
+
+# Open-vocabulary coffee bean detection
+ultralytics==8.4.215
+openai-clip==1.0.1
+setuptools>=65.5.0,<81
+
+# Numerical Computing
+numpy==1.26.4
+pandas==2.2.2
+
+# Image Processing
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# Machine Learning
+scikit-learn==1.5.1
+
+# Data Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Progress Bar
+tqdm==4.66.5
+
+# Utilities
+scipy==1.14.1
+
+# Web Application
+Flask==3.0.3
+Werkzeug==3.0.4
+
+# Model Saving
+h5py==3.11.0
+
+# Image Augmentation
+albumentations==1.4.14
+
+# Jupyter Notebook (optional but recommended)
+jupyter
+ipykernel
+
+# TensorBoard
+tensorboard==2.15.2
+
+# Environment Variables
+python-dotenv==1.0.1
