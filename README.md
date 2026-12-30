@@ -81,18 +81,14 @@ Let:
 - **N** = Total number of detected coffee beans
 - **H** = Number of healthy coffee beans
 
-\[
-\text{Defect Prevalence}
-=
-\frac{N-H}{N}\times100
-\]
+**Defect Prevalence** = { (N-H)/N } * 100
 
 #### 2. Category-Based Defect Calculation
 
 The system calculates defect equivalents separately for each category:
 
-- **Category 1 Equivalents:** \(FB + FS + (SI / 5)\)
-- **Category 2 Equivalents:** \((PB / 3) + (PS / 3) + (SLI / 10)\)
+- **Category 1 Equivalents:** (FB + FS + (SI / 5))
+- **Category 2 Equivalents:** ((PB / 3) + (PS / 3) + (SLI / 10))
 
 Where:
 
@@ -105,21 +101,14 @@ Where:
 
 #### 3. Total Defect Equivalents
 
-\[
-\text{Total Equivalents}
-=
-C1+C2
-\]
+**Total Equivalents** = C1+C2
 
-Where **C1** is the Category 1 equivalent total and **C2** is the Category 2 equivalent total.
+Where **C1** is the Category 1 equivalent total
+      **C2** is the Category 2 equivalent total.
 
 #### 4. Equivalent Rate Calculation
 
-\[
-\text{Equivalent Rate}
-=
-\frac{\text{Total Equivalents}}{N}\times100
-\]
+**Equivalent Rate** = {(Total Equivalents) / N } * 100
 
 ### 7. Quality Grading
 
